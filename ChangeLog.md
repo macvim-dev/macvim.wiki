@@ -6,7 +6,18 @@ The latest snapshot can be downloaded from the
 [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
 only available for Mac OS X 10.6+ and do not support automatic updating.
 
-### Snapshot 57
+### Snapshot 58 (Jun 27, 2011)
+
+*   Plug a major memory leak
+*   Fix bug where no untitled window would open when Dock was clicked
+*   Associate with Lua and VHDL file types (Andrea D'Amore and Trond Danielsen)
+*   Fix cursor drawing issue when `rl` was enabled
+*   Remove hard-coded Cmd-key mappings
+*   Fix bug where view would not maximize when entering full screen on startup
+*   Flush drawing queue before running shell commands
+*   Update to Vim 7.3.237
+
+### Snapshot 57 (Jan 29, 2011)
 
 *   Files opened from command line are added to the MRU (most recently used)
     files menu.  Pass `--nomru` to avoid adding files to MRU which can be
@@ -27,7 +38,7 @@ only available for Mac OS X 10.6+ and do not support automatic updating.
 *   Window title of full screen windows is now shown on Window menu
 *   Update to Vim 7.3.107
 
-### Snapshot 56
+### Snapshot 56 (Dec 21, 2010)
 
 *   Avoid clearing the command line when resizing a Vim window (fixes problems
     with Command-T plugin)
@@ -40,7 +51,7 @@ only available for Mac OS X 10.6+ and do not support automatic updating.
 *   Entering full screen on startup now uses correct screen
 *   Update to Vim 7.3.087
 
-### Snapshot 55
+### Snapshot 55 (Oct 5, 2010)
 
 *   Change heuristic for setting the working directory when opening files from
     Finder: the pwd is never changed for a visible window; a window that
@@ -48,7 +59,7 @@ only available for Mac OS X 10.6+ and do not support automatic updating.
     of the first file opened.
 *   Fix marked text regression (introduced in snapshot 54).
 
-### Snapshot 54
+### Snapshot 54 (Oct 1, 2010)
 
 *   Fix bug which caused DTerm not to work when MacVim was in full screen mode
     (Dmitry Vazhov)
