@@ -82,6 +82,17 @@ searching for `MacVim.app` in Spotlight to find all copies, then delete all but
 one.
 
 
+### Rename the /etc/zshenv file to /etc/zprofile
+
+If MacVim appears to use the wrong PATH variable, you may have run into a zsh configuration problem. Try the following:
+
+        $ sudo mv /etc/zshenv /etc/zprofile
+
+NOTE: If the system already has a /etc/zprofile, make sure you merge the two files instead of overwriting /etc/zprofile.
+
+The problem is caused by /etc/zshenv, which (somewhat erroneously) resets the PATH for every zsh instance, not just login shells. MacVim, running in a non-interactive shell, gets a PATH variable that has the OS X system paths but is missing user-defined paths.
+
+
 ### Ask for help
 
 Post your question to the [vim_mac](http://groups.google.com/group/vim_mac)
