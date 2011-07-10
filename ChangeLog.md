@@ -6,6 +6,15 @@ The latest snapshot can be downloaded from the
 [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
 only available for Mac OS X 10.6+ and do not support automatic updating.
 
+### Snapshot 59 (Jul 10, 2011)
+
+This snapshot is targeted to Mac OS X 10.7 early adopters.  Previous snapshots
+had a problem with the Open/Save panels on Lion which is fixed in this
+snapshot.
+
+*   Fix bug which caused crashes when using the Open/Save panels on Mac OS X
+    10.7 (Lion)
+
 ### Snapshot 58 (Jun 27, 2011)
 
 *   Plug a major memory leak
