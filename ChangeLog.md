@@ -4,7 +4,8 @@ the commit history to see every change.
 
 The latest snapshot can be downloaded from the
 [downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
-only available for Mac OS X 10.6+ and do not support automatic updating.
+only available for Mac OS X 10.6+ and do not support automatic updating.  (Mac
+OS X 10.7 is supported as of snapshot 59.)
 
 ### Snapshot 59 (Jul 10, 2011)
 
