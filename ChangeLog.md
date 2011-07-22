@@ -7,6 +7,12 @@ The latest snapshot can be downloaded from the
 only available for Mac OS X 10.6+ and do not support automatic updating.  (Mac
 OS X 10.7 is supported as of snapshot 59.)
 
+### Snapshot 60 (Jul 22, 2011)
+
+*   Fix bug which caused lock-ups when using zsh on Lion
+*   Update to Vim 7.3.260
+
+
 ### Snapshot 59 (Jul 10, 2011)
 
 This snapshot is targeted to Mac OS X 10.7 early adopters.  Previous snapshots
