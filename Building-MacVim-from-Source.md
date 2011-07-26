@@ -4,6 +4,10 @@ Open up Terminal and type (this requires that you have Git installed):
 
     $ git clone git://github.com/b4winckler/macvim.git
 
+or, for the Mac OS X Lion branch:
+
+    $ git clone git://github.com/b4winckler/macvim.git -b lion
+
 (If you do not have Git installed the "Download" button under the "Source" tab lets you download an archive containing the source code.)
 
 
