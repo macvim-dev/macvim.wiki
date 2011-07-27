@@ -15,6 +15,7 @@ on that platform.)
 
 *   Add support for Lion's native full-screen (only in 10.7).  Note that native
     full-screen does not support the `background` option of `'fuopt'`.
+*   Change keyboard shortcut to enter full-screen to Ctrl+Cmd+f
 *   Add user default `MMNativeFullScreen` to select native or custom
     full-screen.  On Lion the default is to use native full-screen, but you can
     revert to custom full-screen by typing `defaults write org.vim.MacVim
