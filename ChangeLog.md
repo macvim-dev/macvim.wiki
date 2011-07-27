@@ -3,9 +3,26 @@ release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
 The latest snapshot can be downloaded from the
-[downloads page](http://github.com/b4winckler/macvim/downloads).  Snapshots are
-only available for Mac OS X 10.6+ and do not support automatic updating.  (Mac
-OS X 10.7 is supported as of snapshot 59.)
+[downloads page](http://github.com/b4winckler/macvim/downloads).  All new
+snapshots are 64 bit and only available for Mac OS X 10.6 & 10.7.  Snapshots do
+not support automatic updating.
+
+### Snapshot 61 (Jul 27, 2011)
+
+This snapshot is a first attempt at adapting some of the new Lion
+functionality.  (It still runs on Snow Leopard, but there are not many changes
+on that platform.)
+
+*   Add support for Lion's native full-screen (only in 10.7).  Note that native
+    full-screen does not support the `background` option of `'fuopt'`.
+*   Add user default `MMNativeFullScreen` to select native or custom
+    full-screen.  On Lion the default is to use native full-screen, but you can
+    revert to custom full-screen by typing `defaults write org.vim.MacVim
+    MMNativeFullScreen 0` in Terminal.
+*   Maximize both vertically and horizontally by default when entering
+    full-screen (change back to old behavior with `:set fuopt=maxvert`)
+*   Now works again to delete selection by pressing the "delete" key
+*   On Lion windows animate when opened
 
 ### Snapshot 60 (Jul 22, 2011)
 
