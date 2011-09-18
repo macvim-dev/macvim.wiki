@@ -4,8 +4,22 @@ the commit history to see every change.
 
 The latest snapshot can be downloaded from the
 [downloads page](http://github.com/b4winckler/macvim/downloads).  All new
-snapshots are 64 bit and only available for Mac OS X 10.6 & 10.7.  Snapshots do
-not support automatic updating.
+snapshots are only available for Mac OS X 10.7.  Snapshots do not support
+automatic updating.
+
+### Snapshot 62 (Sep 18, 2011)
+
+*   Add preference to disable native full-screen
+*   Fix window dimension autosave regression
+*   Restore hard-coded `Backspace` binding (binding this in the system `gvimrc`
+    caused problems with plugins)
+*   Plug minor memory leak
+*   Draw underline for inline IM inputs regardless of `imdisable` setting
+    (Kazuki Sakamoto)
+*   Hide tabline separator in full-screen
+*   Keep full-screen window maximized when toggling tabline and scrollbars
+*   Update to Vim 7.3.315
+
 
 ### Snapshot 61 (Jul 27, 2011)
 
