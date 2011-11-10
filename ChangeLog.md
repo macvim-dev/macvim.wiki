@@ -7,6 +7,16 @@ The latest snapshot can be downloaded from the
 snapshots are only available for Mac OS X 10.7.  Snapshots do not support
 automatic updating.
 
+### Snapshot 63 (Nov 10, 2011)
+
+This snapshot only has updates to core Vim and the runtime files.  It is a 32
+bit binary since there are problems with the Python interface when building 64
+bit on Lion.
+
+*   32 bit binary (fixes crashes in Python plugins)
+*   Update to Vim 7.3.315
+
+
 ### Snapshot 62 (Sep 18, 2011)
 
 *   Add preference to disable native full-screen
