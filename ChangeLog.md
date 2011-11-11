@@ -14,7 +14,7 @@ bit binary since there are problems with the Python interface when building 64
 bit on Lion.
 
 *   32 bit binary (fixes crashes in Python plugins)
-*   Update to Vim 7.3.315
+*   Update to Vim 7.3.353
 
 
 ### Snapshot 62 (Sep 18, 2011)
