@@ -7,6 +7,15 @@ The latest snapshot can be downloaded from the
 snapshots are only available for Mac OS X 10.7.  Snapshots do not support
 automatic updating.
 
+### Snapshot 64 (Jan 02, 2012)
+
+This snapshot contains a patch to core Vim which fixes a bug that could cause
+Vim to crash when closing a split.
+
+*   Fix netbeans support (patch by @ervandew)
+*   Update to Vim 7.3.390
+
+
 ### Snapshot 63 (Nov 10, 2011)
 
 This snapshot only has updates to core Vim and the runtime files.  It is a 32
