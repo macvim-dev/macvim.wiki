@@ -3,7 +3,7 @@ release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
 [Download the latest snapshot](http://github.com/b4winckler/macvim/downloads)
-for *Mac OS X 10.7*.  Snapshots for
+for **Mac OS X 10.7**.  Snapshots for
 [Mac OS X 10.6](https://github.com/alexlovelltroy/macvim/downloads) are
 maintained by @alexlovelltroy.  Note that snapshots do not support automatic
 updating.
