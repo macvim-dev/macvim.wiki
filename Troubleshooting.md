@@ -124,6 +124,5 @@ keep your inbox clean.  These groups are moderated so your first post may take
 up to a day before it arrives to the group (subsequent posts should show up
 within a few minutes).
 
-Please read the
-[guidelines](http://groups.google.com/group/vim_use/web/vim-information) before
-posting to either of these groups.
+Please read the [guidelines](http://www.vim.org/maillist.php) before posting to
+either of these groups.
