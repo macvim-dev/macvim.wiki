@@ -1,4 +1,3 @@
-
 ### How do I save configuration settings?
 
 All settings should be saved in a file named `.gvimrc` which must be located in
@@ -74,26 +73,6 @@ Recently Used file menu (_requires_ Snapshot 57 or later). The `-c ..` switch
 ensures that Terminal gets focus again after closing the commit message.  (Note
 that you need to put the `mvim` script in your path for this to work.)
 
-### Why MacVim, when not launched via the Terminal.app, may not pick up my `$PATH` (or other variables)?
-
-The problem, rather complicated, seems to stem when using `zsh` as the default
-shell for the system (it can be set in the System Preferences). A lengthy
-description of the problem can be found
-[here](http://vim.1045645.n5.nabble.com/MacVim-and-PATH-td3388705.html) but the
-quick solution involves two steps: set your `PATH` (or any other variable
-you may need) in `~/.zprofile` and clone (if not already present) `/etc/zshenv`
-to `/etc/zprofile`. The steps can be achieved, assuming you have your
-`PATH` set in `~/.zshrc` with the commands
-
-    cat .zshrc | grep "export PATH" >> .zprofile
-    sudo mv /etc/zshenv /etc/zprofile
-
-Be careful not to override `/etc/zprofile`. Try to restart MacVim (not from
-the Terminal) and check for the results.
-
-There is a caveat: when using `Terminal.app`, all the variables set in
-`.zprofile` *and* `.zshrc` will contain duplicate items. To fix it add
-`typeset -U name_of_the_variable` to your `.zshrc`.
 
 ### My question is not answered in this FAQ.  Where can I ask for help?
 
