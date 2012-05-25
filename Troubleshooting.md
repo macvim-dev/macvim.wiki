@@ -1,4 +1,3 @@
-
 This troubleshooting guide lists steps to take in order to find the source of
 some common problems.
 
@@ -104,7 +103,7 @@ If the above alone does not work, there is an additional step involved. Set
 your `PATH` (or any other variable you may need) in `~/.zprofile`. To do that,
 assuming you have your `PATH` set in `~/.zshrc`, use the command
 
-    cat .zshrc | grep "export PATH" >> .zprofile
+        $ cat ~/.zshrc | grep "export PATH" >> ~/.zprofile
 
 There is a caveat: when using `Terminal.app`, the variables present
 in `.zprofile` *and* `.zshrc` will contain duplicate items. To avoid confusion
