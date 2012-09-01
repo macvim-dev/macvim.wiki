@@ -3,10 +3,31 @@ release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
 
 [Download the latest snapshot](http://github.com/b4winckler/macvim/downloads)
-for **Mac OS X 10.7**.  Snapshots for
+for **Mac OS X 10.8**.  Snapshots for
 [Mac OS X 10.6](https://github.com/alexlovelltroy/macvim/downloads) are
-maintained by @alexlovelltroy.  Note that snapshots do not support automatic
-updating.
+maintained by @alexlovelltroy.  Snapshots for OS X 10.7 will appear shortly.
+
+Note that snapshots do not support automatic updating.
+
+### Snapshot 65 (Sep 01, 2012)
+
+*   Core Text renderer is used by default (change to Cocoa renderer in advanced
+    preferences panel)
+*   Toolbar is hidden by default (enable by adding the line `set go+=T` to
+    `~/.gvimrc`)
+*   Build as 64 bit binary again (previous Python issue that forced the switch
+    to 32 bit is no longer reproducible, so hopefully it has either gone away
+    with OS X 10.8 or due to some update to core Vim)
+*   Fix bug where cursor would spill into neighboring cells on Retina displays
+*   Add 2x images for tab bar
+*   Fix bug where memory usage would build up while MacVim was in the
+    background (patch by Jonathan del Strother)
+*   Fix spurious inertial trackpad scrolling issues
+*   Flush more aggressively whilst searching in included files (fixes an issue
+    where the completion menu would take a long time to appear)
+*   Add way to stop `macvim` color scheme from loading (add
+    `let macvim_skip_colorscheme=1` to `~/.vimrc)
+*   Update to Vim 7.3.646
 
 ### Snapshot 64 (Jan 02, 2012)
 
