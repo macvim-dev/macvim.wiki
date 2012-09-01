@@ -18,7 +18,7 @@ First clone the repo as above, then `configure` with the flags you want, e.g.:
                   --enable-perlinterp \
                   --enable-cscope
 
-(Note: Make sure vim and MacVim are built with the same compiler. If you configure with `CC=clang`, you _have_ to switch `vim/MacVim/MacVim.xcodeproj` to clang too, else IPC between backend and gui won't work.)
+**Note**: As of Mac OS X 10.8 (Mountain Lion) you must set the environment variable `CC=clang` before calling `configure`, e.g. type `CC=clang ./configure` and then add any flags to `configure`.  (If you want to build with `clang` on earlier platforms then you _have_ to switch `vim/MacVim/MacVim.xcodeproj` to clang too, else IPC between backend and gui won't work.)
 
 Once this has finished, build the project:
 
