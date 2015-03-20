@@ -45,7 +45,7 @@ help on the [vim_use](http://groups.google.com/group/vim_use) Google Group.
 
 ## Try a newer version of MacVim
 
-Download the latest [snapshot](https://github.com/b4winckler/macvim/wiki/ChangeLog) build of MacVim and see if the problem is still
+Download the latest [snapshot](https://github.com/macvim-dev/macvim/wiki/ChangeLog) build of MacVim and see if the problem is still
 there.
 
 
