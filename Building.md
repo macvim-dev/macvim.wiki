@@ -70,7 +70,7 @@ icons to make them more legible.  (The official build of MacVim uses the Envy
 Code R font.)
 
 It is also possible to [download document
-icons](https://github.com/downloads/b4winckler/macvim/MacVim-docicon-pack.tbz)
+icons](https://github.com/macvim-dev/macvim/releases/download/start/MacVim-docicon-pack.tbz)
 and unpack them to `src/MacVim/icons` if the automatic generation fails for
 some reason.
 
