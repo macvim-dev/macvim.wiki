@@ -2,7 +2,8 @@
 
 ## Deploy
 
- - Create `snapshot-NUMBER` tag and push the tag to the origin. **Don't use `git push origin --tags`**!
+ - Create `snapshot-NUMBER` tag and push the tag to the origin.
+   - **Don't use `git push origin --tags`**!
 ```
     $ git tag snapshot-NUMBER
     $ git push origin snapshot-NUMBER
