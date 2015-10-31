@@ -2,6 +2,8 @@
 
 ## Deploy
 
+ - Update `src/MacVim/Info.plist CFBundleVersion` to NUMBER.
+ - Commit `src/MacVim/Info.plist` with meaningful commit log like [this](https://github.com/macvim-dev/macvim/releases/tag/snapshot-77) and push it.
  - Create `snapshot-NUMBER` tag and push the tag to the origin.
    - **Don't use `git push origin --tags`**!
 ```
