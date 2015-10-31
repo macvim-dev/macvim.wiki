@@ -1,6 +1,6 @@
 # Deployment
 
-## Deploy
+## Deploy [![Build Status](https://travis-ci.org/macvim-dev/macvim.svg?branch=master)](https://travis-ci.org/macvim-dev/macvim)
 
  - Update `src/MacVim/Info.plist CFBundleVersion` to NUMBER.
  - Commit `src/MacVim/Info.plist` with meaningful commit log like [this](https://github.com/macvim-dev/macvim/releases/tag/snapshot-77) and push it.
