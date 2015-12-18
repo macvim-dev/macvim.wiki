@@ -1,1 +1,1 @@
-[MacVim Home Page](http://macvim-dev.github.io/macvim) http://macvim-dev.github.io/macvim
+MacVim Home Page http://macvim-dev.github.io/macvim
