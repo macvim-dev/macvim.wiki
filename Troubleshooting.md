@@ -9,8 +9,8 @@ Download the latest [snapshot](https://github.com/macvim-dev/macvim/releases/lat
 
 Quit MacVim, to ensure, Open `Terminal.app`, and kill all MacVim and Vim processes using `killall` command.
 
-    $ killall MacVim
-    $ killall Vim
+    $ killall -9 MacVim
+    $ killall -9 Vim
 
 Reset the preferences. (It cannot be undone, so you will have to open up the preferences and restore them manually later.)
 
