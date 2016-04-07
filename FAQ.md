@@ -74,6 +74,13 @@ ensures that Terminal gets focus again after closing the commit message.  (Note
 that you need to put the `mvim` script in your path for this to work.)
 
 
+### How can I disable autoupdate (Sparkle)?
+
+Open Terminal and enter
+
+    $ defaults write org.vim.MacVim SUEnableAutomaticChecks -bool false
+
+
 ### My question is not answered in this FAQ.  Where can I ask for help?
 
 Please consult the [[Troubleshooting]] guide before asking for help!  After
