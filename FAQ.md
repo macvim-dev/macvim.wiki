@@ -81,6 +81,10 @@ Open Terminal and enter
     $ defaults write org.vim.MacVim SUEnableAutomaticChecks -bool false
 
 
+### How can I use Python 2.x and Python 3.x at the same time?
+
+[[Python-2.x-and-Python-3.x]]
+
 ### My question is not answered in this FAQ.  Where can I ask for help?
 
 Please consult the [[Troubleshooting]] guide before asking for help!  After
