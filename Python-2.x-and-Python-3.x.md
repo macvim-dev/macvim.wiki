@@ -15,7 +15,7 @@ But MacVim binary distribution doesn't allow to use Python 2.7 and Python 3.5 at
     E837: This Vim cannot execute :py3 after using :python
     E263: Sorry, this command is disabled, the Python library could not be loaded.
 
-You must build Python 2.x and 3.x as the following way by yourself.
+You must build MacVim, Python 2.x and 3.x as the following way by yourself.
 
 - Install python 2.7.11
 
