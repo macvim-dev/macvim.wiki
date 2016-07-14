@@ -66,6 +66,14 @@ Use the official MacVim Homebrew formula with the option.
     $ brew tap macvim-dev/macvim
     $ brew install --HEAD macvim-dev/macvim/macvim --with-properly-linked-python2-python3
 
+- Verify
+
+    $ /usr/local/Cellar/macvim/HEAD/bin/vim --version|grep python
+    +cscope          +lispindent      +python/dyn      +viminfo
+    +cursorbind      +listcmds        +python3/dyn     +vreplace
+
+Both `+python/dyn` and `+python3/dyn` should be here.
+
 - Sample setting
 
 `.vimrc`
