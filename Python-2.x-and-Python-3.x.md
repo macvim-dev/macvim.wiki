@@ -68,6 +68,8 @@ Use the official MacVim Homebrew formula with the option.
 
 - Verify
 
+Check version output
+
     $ /usr/local/Cellar/macvim/HEAD/bin/vim --version|grep python
     +cscope          +lispindent      +python/dyn      +viminfo
     +cursorbind      +listcmds        +python3/dyn     +vreplace
