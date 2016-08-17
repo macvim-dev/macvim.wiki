@@ -1,3 +1,7 @@
+### How to install MacVim?
+
+Download `MacVim.dmg` from latest binary release page https://github.com/macvim-dev/macvim/releases/latest, open the dmg file, and copy `MacVim.app` to `/Applications`.
+
 ### How do I save configuration settings?
 
 All settings should be saved in a file named `.gvimrc` which must be located in
