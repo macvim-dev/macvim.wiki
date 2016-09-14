@@ -1,16 +1,16 @@
-MacVim binary distribution is enabled to use Python 2.7 and Python 3.5 out of the box with Homebrew Pythons (These Python 2.x and 3.x version number may vary with MacVim snapshot version. Please take a look at release description.)
+MacVim binary distribution is enabled to use Python 2.7 and Python 3.5.2 out of the box with Homebrew Pythons (These Python 2.x and 3.x version number may vary with MacVim snapshot version. Please take a look at release description.)
 
 `.vimrc` example for `pyenv install 2.7.11`
 
     let $PYTHONHOME=$HOME."/.pyenv/versions/2.7.11"
     set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
 
-and for `pyenv install 3.5.1`
+and for `pyenv install 3.5.2`
 
-    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.1"
-    set pythonthreedll=$HOME/.pyenv/versions/3.5.1/lib/libpython3.5m.dylib
+    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.2"
+    set pythonthreedll=$HOME/.pyenv/versions/3.5.2/lib/libpython3.5m.dylib
 
-But MacVim binary distribution doesn't allow to use Python 2.7 and Python 3.5 at the same time due to Python shared modules.
+But MacVim binary distribution doesn't allow to use Python 2.7 and Python 3.5.2 at the same time due to Python shared modules.
 
     E837: This Vim cannot execute :py3 after using :python
     E263: Sorry, this command is disabled, the Python library could not be loaded.
@@ -38,7 +38,7 @@ Use otool to verify the binary.
 
 `libpython2.7.dylib` should be included in the result.
 
-- Install python 3.5.1
+- Install python 3.5.2
 
 Use pyenv.
 
@@ -46,15 +46,15 @@ Use pyenv.
         LDSHARED="clang -bundle" \
         LDCXXSHARED="clang++ -bundle" \
         BLDSHARED="clang -bundle -lpython3.5m" \
-        pyenv install 3.5.1
+        pyenv install 3.5.2
 
-- Verify python 3.5.1
+- Verify python 3.5.2
 
 Use otool to verify the binary.
 
-    $ otool -L $HOME/.pyenv/versions/3.5.1/lib/python3.5/lib-dynload/_ctypes.cpython-35m-darwin.so
-    /Users/foo/.pyenv/versions/3.5.1/lib/python3.5/lib-dynload/_ctypes.cpython-35m-darwin.so:
-            /Users/foo/.pyenv/versions/3.5.1/lib/libpython3.5m.dylib (compatibility version 3.5.0, current version 3.5.0)
+    $ otool -L $HOME/.pyenv/versions/3.5.2/lib/python3.5/lib-dynload/_ctypes.cpython-35m-darwin.so
+    /Users/foo/.pyenv/versions/3.5.2/lib/python3.5/lib-dynload/_ctypes.cpython-35m-darwin.so:
+            /Users/foo/.pyenv/versions/3.5.2/lib/libpython3.5m.dylib (compatibility version 3.5.0, current version 3.5.0)
             /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
 
 `libpython3.5m.dylib` should be included in the result.
@@ -83,8 +83,8 @@ Both `+python/dyn` and `+python3/dyn` should be here.
     let $PYTHONHOME=$HOME."/.pyenv/versions/2.7.11"
     set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
     py import sys
-    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.1"
-    set pythonthreedll=$HOME/.pyenv/versions/3.5.1/lib/libpython3.5m.dylib
+    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.2"
+    set pythonthreedll=$HOME/.pyenv/versions/3.5.2/lib/libpython3.5m.dylib
     py3 import sys
 
 - Test
