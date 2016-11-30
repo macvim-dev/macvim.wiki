@@ -85,6 +85,10 @@ Open Terminal and enter
     $ defaults write org.vim.MacVim SUEnableAutomaticChecks -bool false
 
 
+### How can I build MacVim by myself?
+
+[[Building]]
+
 ### How can I use Python 2.x and Python 3.x at the same time?
 
 [[Python-2.x-and-Python-3.x]]
