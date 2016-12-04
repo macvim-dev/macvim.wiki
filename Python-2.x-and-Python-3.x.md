@@ -1,21 +1,11 @@
-MacVim binary distribution is enabled to use Python 2.7 and Python 3.5.2 out of the box with Homebrew Pythons (These Python 2.x and 3.x version number may vary with MacVim snapshot version. Please take a look at release description.)
-
-`.vimrc` example for `pyenv install 2.7.11`
-
-    let $PYTHONHOME=$HOME."/.pyenv/versions/2.7.11"
-    set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
-
-and for `pyenv install 3.5.2`
-
-    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.2"
-    set pythonthreedll=$HOME/.pyenv/versions/3.5.2/lib/libpython3.5m.dylib
+MacVim binary distribution is enabled to use Python 2.7 and Python 3.5.2 out of the box (These Python 2.x and 3.x version number may vary with MacVim snapshot version. Please take a look at release description.)
 
 But MacVim binary distribution doesn't allow to use Python 2.7 and Python 3.5.2 at the same time due to Python shared modules.
 
     E837: This Vim cannot execute :py3 after using :python
     E263: Sorry, this command is disabled, the Python library could not be loaded.
 
-You must build MacVim, Python 2.x and 3.x as the following way by yourself if you really really want to use Python 2.x and 3.x at the same time.
+You must build MacVim, Python 2.x and 3.x as the following way by yourself if you really really want to use Python 2.x and 3.x at the same time. It's not common use case.
 
 - Install python 2.7.11
 
