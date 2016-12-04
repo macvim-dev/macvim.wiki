@@ -9,7 +9,7 @@ You must build MacVim, Python 2.x and 3.x as the following way by yourself if yo
 
 - Install python 2.7.11
 
-Use pyenv.
+Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
 
     $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
         LDSHARED="clang -bundle" \
@@ -30,7 +30,7 @@ Use otool to verify the binary.
 
 - Install python 3.5.2
 
-Use pyenv.
+Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
 
     $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
         LDSHARED="clang -bundle" \
@@ -68,14 +68,14 @@ Both `+python/dyn` and `+python3/dyn` should be here.
 
 - Sample setting
 
+This setting is just sample, and it just uses the pyenv Python runtime what we used to build MacVim. The path is vary with your system.
+
 `.vimrc`
 
-    let $PYTHONHOME=$HOME."/.pyenv/versions/2.7.11"
+    set pythonhome=$HOME/.pyenv/versions/2.7.11
     set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
-    py import sys
-    let $PYTHONHOME=$HOME."/.pyenv/versions/3.5.2"
+    set pythonthreehome=$HOME/.pyenv/versions/3.5.2
     set pythonthreedll=$HOME/.pyenv/versions/3.5.2/lib/libpython3.5m.dylib
-    py3 import sys
 
 - Test
 
