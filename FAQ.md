@@ -1,6 +1,6 @@
 ### How to install MacVim?
 
-Download `MacVim.dmg` from latest binary release page https://github.com/macvim-dev/macvim/releases/latest, open the dmg file, and copy `MacVim.app` to `/Applications`.
+Download `MacVim.dmg` from [latest binary release page](https://github.com/macvim-dev/macvim/releases/latest), open the `.dmg` file, and copy `MacVim.app` to `/Applications`.
 
 ### How do I save configuration settings?
 
@@ -62,8 +62,7 @@ Add the line `set backupcopy=yes` to your `.gvimrc` file.  Type
 
 ### How can I open files from Terminal?
 
-Put the script `mvim` which comes bundled with the MacVim download somewhere in
-your path.  Type `:h macvim-start` for more information.
+Put the `mvim` script (which is located on the `.dmg` that MacVim itself came from) somewhere in your path.  Type `:h macvim-start` for more information.
 
 
 ### How can I use MacVim to edit Git commit messages?
