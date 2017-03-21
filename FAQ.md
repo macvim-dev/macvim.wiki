@@ -62,7 +62,7 @@ Add the line `set backupcopy=yes` to your `.gvimrc` file.  Type
 
 ### How can I open files from Terminal?
 
-Put the `mvim` script (which is located on the `.dmg` that MacVim itself came from) somewhere in your path.  Type `:h macvim-start` for more information.
+Use the `mvim` script (which is located in the `MacVim.app`, like `/Applications/MacVim.app/Contents/MacOS/mvim`.) Type `:h macvim-start` for more information.
 
 
 ### How can I use MacVim to edit Git commit messages?
