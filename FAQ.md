@@ -74,7 +74,7 @@ Add the following line to the file `~/.profile`:
 The `--nomru` switch ensures that the commit message is not added to the Most
 Recently Used file menu (_requires_ Snapshot 57 or later). The `-c ..` switch
 ensures that Terminal gets focus again after closing the commit message.  (Note
-that you need to put the `mvim` script in your path for this to work.)
+that you need to put the `mvim` script path in your PATH environment for this to work.)
 
 
 ### How can I disable autoupdate (Sparkle)?
