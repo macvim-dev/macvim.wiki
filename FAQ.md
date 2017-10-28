@@ -88,6 +88,12 @@ Open Terminal and enter
 
 [[Building]]
 
+### Black screen on Full Screen?
+
+Execute the following command in Terminal.app if you're using `Use Core Text renderer` and `Prefer native full-screen support` in `Preferences` > `Advanced`.
+
+    $ defaults write org.vim.MacVim MMUseCGLayerAlways -bool YES
+
 ### How can I use Python 2.x and Python 3.x at the same time?
 
 [[Python-2.x-and-Python-3.x]]
