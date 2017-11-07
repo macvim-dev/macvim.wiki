@@ -37,6 +37,17 @@ default behavior, open Terminal and enter
     $ defaults write org.vim.MacVim MMZoomBoth 1
 
 
+### How to use Python/Ruby/Lua interface in MacVim?
+
+The easiest way is using Homebrew https://brew.sh/. Install Homebrew and `brew install python3`, `brew install ruby`, or `brew install lua`.
+
+You can use any distribution of Python/Ruby/Lua dylib binaries as long as those versions are the same as the MacVim binary supported version. You may need to set up your .vimrc like following.
+
+    set pythonthreedll=/opt/Python3.6.3/Frameworks/Python.framework/Versions/3.6/Python
+    set rubydll=/opt/Ruby2.4.1/lib/libruby.2.4.dylib
+    set luadll=/opt/Lua5.2.1/lib/liblua.dylib
+
+
 ### How do I configure Xcode to open files in MacVim?
 
 In Xcode, open the Preferences and click the "File Types" tab, then expand
