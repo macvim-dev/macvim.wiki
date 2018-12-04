@@ -1,3 +1,7 @@
+### Installing MacVim
+
+For installing MacVim, it's recommended to use the official binary releases of Homebrew instead. See [[Installing]]. Below are instructions for building MacVim if you would like to modify it.
+
 ### How to get the MacVim source code
 
 Open up Terminal and type (this requires that you have Git installed):
