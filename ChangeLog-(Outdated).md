@@ -1,3 +1,8 @@
+*Outdated Information*
+
+This page is outdated. For the latest list of changes, go to the [release](https://github.com/macvim-dev/macvim/releases) page which contains the release notes for each release.
+----
+
 This page lists changes by snapshot in reverse chronological order since the
 release of MacVim 7.3.  The list itself is not meant to be exhaustive, check
 the commit history to see every change.
