@@ -1,6 +1,7 @@
-*Outdated Information*
+## Outdated Information
 
 This page is outdated. For the latest list of changes, go to the [release](https://github.com/macvim-dev/macvim/releases) page which contains the release notes for each release.
+
 ----
 
 This page lists changes by snapshot in reverse chronological order since the
