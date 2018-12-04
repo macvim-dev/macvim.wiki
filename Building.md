@@ -53,3 +53,7 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 *   Mac OS X SDK version: `--with-macsdk=VER` (`VER=10.4,10.5,10.6,..`)
 
 To see all available flags, type `./configure --help`.
+
+### How to debug MacVim
+
+If you would like to debug MacVim using Xcode, you first have to build Vim using `make` (see above). After you build the Vim binary, open `src/MacVim/MacVim.xcodeproj` and you can build, run, and debug MacVim code from within Xcode.
