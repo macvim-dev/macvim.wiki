@@ -1,6 +1,6 @@
 ### How to install MacVim?
 
-Download `MacVim.dmg` from [latest binary release page](https://github.com/macvim-dev/macvim/releases/latest), open the `.dmg` file, and copy `MacVim.app` to `/Applications`.
+Download `MacVim.dmg` from [latest binary release page](https://github.com/macvim-dev/macvim/releases/latest), open the `.dmg` file, and copy `MacVim.app` to `/Applications`. See [[Installing]].
 
 ### How do I save configuration settings?
 
@@ -101,6 +101,8 @@ Open Terminal and enter
 
 ### Black screen on Full Screen?
 
+(This is outdated information as of Mojave. CGLayer is deprecated. If you see black screen, [file an issue](https://github.com/macvim-dev/macvim/issues/new))
+
 Execute the following command in Terminal.app if you're using `Use Core Text renderer` and `Prefer native full-screen support` in `Preferences` > `Advanced`.
 
     $ defaults write org.vim.MacVim MMUseCGLayerAlways -bool YES
@@ -110,6 +112,8 @@ Execute the following command in Terminal.app if you're using `Use Core Text ren
 [[Python-2.x-and-Python-3.x]]
 
 ### My question is not answered in this FAQ.  Where can I ask for help?
+
+Make sure you read MacVim's help page first by typing `:help macvim` within MacVim, or [here](https://github.com/macvim-dev/macvim/blob/master/runtime/doc/gui_mac.txt).
 
 Please consult the [[Troubleshooting]] guide before asking for help!  After
 doing so you may post your question to the
@@ -126,3 +130,5 @@ within a few minutes).
 Please read the
 [guidelines](http://groups.google.com/group/vim_use/web/vim-information) before
 posting to either of these groups.
+
+You can also [file an issue](https://github.com/macvim-dev/macvim/issues/new) if you cannot figure it out.
