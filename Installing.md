@@ -9,4 +9,4 @@ Two main options:
 
 ### The other way
 
- - [[Building (not recommended way)]]
+ - [[Building]]
