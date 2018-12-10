@@ -8,9 +8,9 @@ called `macvim.log`.  Be sure to type each command carefully or it will not work
 
 2.  Open Terminal and type
 
-        $ defaults write org.vim.MacVim MMLogLevel 7
-        $ defaults write org.vim.MacVim MMLogToStdErr 1
-        $ /Applications/MacVim.app/Contents/MacOS/Vim -g -f 2> macvim.log
+        defaults write org.vim.MacVim MMLogLevel 7
+        defaults write org.vim.MacVim MMLogToStdErr 1
+        /Applications/MacVim.app/Contents/MacOS/Vim -g -f 2> macvim.log
 
     (The last step assumes that you have put MacVim in your `/Applications`
     folder; adjust the last path if you have put it somewhere else.  If you have
@@ -24,7 +24,7 @@ called `macvim.log`.  Be sure to type each command carefully or it will not work
 
 4.  Go back to Terminal and type
 
-        $ defaults delete org.vim.MacVim MMLogLevel
-        $ defaults delete org.vim.MacVim MMLogToStdErr
+        defaults delete org.vim.MacVim MMLogLevel
+        defaults delete org.vim.MacVim MMLogToStdErr
 
     in order to disable debug logging.
