@@ -4,7 +4,7 @@
 
  - Update `src/MacVim/Info.plist CFBundleVersion` to NUMBER.
  - Commit `src/MacVim/Info.plist` with meaningful commit log like [this](https://github.com/macvim-dev/macvim/commit/8bd158609c1d7a1fa92d3a0f21be0b31f08efb67) and push it.
- - Create a signed annotated `snapshot-NUMBER` tag and push the tag to the origin.
+ - Create a signed annotated `snapshot-NUMBER` tag (make sure you have Git set up to sign, and the signature is registered at Github) and push the tag to the origin.
    - **Don't use `git push origin --tags`**!
 ```
     $ git tag -a -s snapshot-NUMBER
