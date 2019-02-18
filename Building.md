@@ -1,6 +1,6 @@
 ### Installing MacVim
 
-For installing MacVim, it's recommended to use the official binary releases of Homebrew instead. See [[Installing]]. Below are instructions for building MacVim if you would like to modify it.
+For installing MacVim, it's recommended to use the official binary releases. See [[Installing]]. Below are instructions for building MacVim if you would like to modify it.
 
 ### How to get the MacVim source code
 
