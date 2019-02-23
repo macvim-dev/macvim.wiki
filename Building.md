@@ -16,8 +16,7 @@ Open up Terminal and type (this requires that you have Git installed):
 First clone the repo as above, then `configure` with the flags you want, e.g.:
 
     $ cd macvim/src
-    $ ./configure --with-features=huge \
-                  --enable-rubyinterp \
+    $ ./configure --enable-rubyinterp \
                   --enable-pythoninterp \
                   --enable-perlinterp \
                   --enable-cscope
