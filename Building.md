@@ -42,7 +42,7 @@ and drag the MacVim icon into your `Applications` folder.
 
 You can enable extra Vim features by passing the appropriate flags to `configure`.  These are the parameters to `configure` you are most likely to want to enable:
 
-*   All standard features: `--with-features=huge`
+*   All standard features (this is turned on by default): `--with-features=huge`
 *   Cscope support: `--enable-cscope`
 *   Python interpreter: `--enable-pythoninterp`
 *   Ruby interpreter: `--enable-rubyinterp`
