@@ -1,5 +1,10 @@
 When you see a problem or bug, or just have general feedback or suggestions, feel free to [file an issue](https://github.com/macvim-dev/macvim/issues/new).
 
+Before reporting an issue, you may want to try the following:
+
+1. Use Vim in the terminal and see if the issue still exists.
+2. Launch MacVim without any plugins or custom settings by doing `mvim -u NONE -U NONE`. This helps isolate whether it's an issue with a setting or plugin.
+
 When reporting an issue, it's often useful to include the following information:
 
 1. How you installed MacVim. The main ways are: [official release](https://github.com/macvim-dev/macvim/releases), Homebrew, or building from source.
