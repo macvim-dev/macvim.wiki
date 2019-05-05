@@ -31,6 +31,10 @@ The resulting app bundle will reside under `MacVim/build/Release`.  To try it ou
 
     $ open MacVim/build/Release/MacVim.app
 
+To open the terminal version of MacVim, type:
+
+    $ MacVim/build/Release/MacVim.app/Contents/bin/vim
+
 To install MacVim, type
 
     $ open MacVim/build/Release
