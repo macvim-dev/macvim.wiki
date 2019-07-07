@@ -3,7 +3,7 @@ When you see a problem or bug, or just have general feedback or suggestions, fee
 Before reporting an issue, you may want to try the following:
 
 1. Use Vim in the terminal and see if the issue still exists.
-2. Launch MacVim without any plugins or custom settings by doing `mvim -u NONE -U NONE`. This helps isolate whether it's an issue with a setting or plugin.
+2. Launch MacVim without any plugins or custom settings by doing `mvim --clean`. This helps isolate whether it's an issue with a setting or plugin.
 3. See if your question is answered in the [FAQ](https://github.com/macvim-dev/macvim/wiki/FAQ).
 
 When reporting an issue, it's often useful to include the following information:
