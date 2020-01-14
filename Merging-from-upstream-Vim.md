@@ -8,6 +8,8 @@ MacVim is a fork of Vim, and as such it routinely needs to merge from upstream. 
 
 # Steps
 
+**Note**: Merging from upstream is usually done by the code maintainer. This is necessary because each merge is usually an involved process and requires going through a lot of files/merge conflicts, and isn't very conductive to a pull-request model that are hard to properly review. Please do not file a pull request to merge from upstream. If you notice that MacVim hasn't merged from upstream in a while (2-3 weeks), file [an issue](http://github.com/macvim-dev/macvim/issues).
+
 To merge from upstream, add both the Vim (use the remote name `vim` to be consistent with version history) and MacVim remote to your Git repository, then run `git merge vim/master`. Resolve conflicts and commit/push.
 
 Note: We don't usually use a pull-request model for upstream merges mostly because it's quite hard to review said code and mostly for historical reasons.
