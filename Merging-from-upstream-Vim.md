@@ -1,0 +1,36 @@
+# Background
+
+MacVim is a fork of Vim, and as such it routinely needs to merge from upstream. The process is not completely trivial as MacVim is an intrusive fork, in that it doesn't simply wraps a Vim executable in a GUI with minimal change, but instead has source code changes sprinkled all over Vim. There are a lot of reasons for that, but in particular:
+
+* Vim isn't designed to be embeddable (which NeoVim helps resolve). In particular, the GUI code is quite intermingled with the core source code. Vim doesn't have a native GUI frontend for macOS, as such there needs to be a fair amount of code added to support it.
+* MacVim makes modifications to the documentation and runtime files to provide a more seamless experience rather than simply slapping a raw Vim binary inside terminal emulator.
+* Certain features like trackpad gesture support or Dark Mode support in scripting relies modifying core source code.
+
+# Steps
+
+To merge from upstream, add both the Vim (use the remote name `vim` to be consistent with version history) and MacVim remote to your Git repository, then run `git merge vim/master`. Resolve conflicts and commit/push.
+
+Note: We don't usually use a pull-request model for upstream merges mostly because it's quite hard to review said code and mostly for historical reasons.
+
+## Caveats
+
+Most merges will result in merge conflicts and need some cleanups. Some caveats to pay attention to:
+* While annoying, the committer should review at least the descriptions of every single change in Vim to watch out for potential gotchas. Sometimes there are important changes that introduce subtle bugs while not generating merge conflicts, and human eyes is still the best way to catch such issues. A good command to run is to `git log --reverse origin/master..vim/master | vim -` to get a list of commits to review.
+* Incremental builds sometimes could cause issues. For safety, do a `make clean` first to make sure there isn't stale builds.
+* A lot of MacVim-specific code are wrapped under `FEAT_GUI_MACVIM`, and merge conflicts tend to be changes around those places as the contexts around the code blocks have changed. Watch out for refactored code as Git doesn't do a good job tracking those so if you see mass deletions/additions, make sure the MacVim-specific changes make it across as well.
+* Files that need special handling:
+** `src/ex_cmdidxs.h`: This file is auto-generated from all the registered Vim Ex commands. Since MacVim has unique commands (e.g. `:macmenu`) this file is likely to generate a conflict every time Vim adds a command. Use `make cmdidxs` to regenerate this file.
+** `README.md` in Vim's repo is moved to `README_vim.md` (which is linked to from MacVim's `README.md`). Because Git doesn't have native rename tracking, it tends to get confused by any change in Vim's README file. Usually you just want to  use the MacVim's version (`git checkout --ours -- README.md`), and copy the file to `README_vim.md` instead (`git show vim/master:README.md > README_vim.md`).
+** `.travis.yml` is quite different from upstream. Usually, we don't merge from upstream and you can directly pick  MacVim's version, but it's useful to see if there are interesting changes that could be applied to MacVim as well.
+* Because Vim's repo doesn't always update runtime files, it's possible that help tags (`runtime/doc/tags`) from the upstream repo is a little outdated. It's nice to use the `helptags` command to generate help tags when merging from upstream.
+
+It's also sometimes easier to merge small amounts of Vim commits one at a time (e.g. 100-200 commits) instead of all at once if MacVim is a little behind.
+
+# Future
+
+Long term, MacVim should try to minimize the change from Vim, to make each merge easier and less error-prone. As of this writing (2020-01-14) there are ~2000 lines of diff for all of Vim's C code (`src/*.c`). Possible ways to improve the situation:
+* Some of the changes are because Vim's macOS support is a little lacking and MacVim added macOS-specific features. Integrate some of MacVim's changes back upstream to avoid having to maintain them locally on MacVim's side.
+* Refactor all the `FEAT_GUI_MACVIM` code blocks to be more merge friendly by moving them to individual lines.
+* If possible, avoid changes in core Vim and prefer doing them in `src/MacVim`.
+
+Suggestions are welcome for improvements to make the code easier to merge and maintain.
