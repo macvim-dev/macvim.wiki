@@ -2,6 +2,8 @@
 
 Download `MacVim.dmg` from [latest binary release page](https://github.com/macvim-dev/macvim/releases/latest), open the `.dmg` file, and copy `MacVim.app` to `/Applications`. See [[Installing]].
 
+If you would like to use a package manager instead, you can use [Homebrew](https://brew.sh/) to install MacVim. Simply download Homebrew and do `brew install macvim`.
+
 ### How do I save configuration settings?
 
 All settings should be saved in a file named `.gvimrc` which must be located in
