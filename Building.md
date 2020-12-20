@@ -51,8 +51,8 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 *   Python interpreter: `--enable-pythoninterp`
 *   Ruby interpreter: `--enable-rubyinterp`
 *   Perl interpreter: `--enable-perlinterp`
-*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS=x86_64,i386,ppc,..`, one
-    or more items in quotation marks separated by spaces)
+*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS=x86_64,arm64,i386,ppc,..`, one
+    or more items separated by spaces)
 *   Mac OS X SDK version: `--with-macsdk=VER` (`VER=10.4,10.5,10.6,..`)
 *   Disable [Sparkle](https://sparkle-project.org) (auto-updater): `--disable-sparkle`
 
