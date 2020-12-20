@@ -11,8 +11,8 @@
     $ git push origin snapshot-NUMBER
 ```
 
- - Go to the [Tags](https://github.com/macvim-dev/macvim/tags) page and find the tag you made and create a release out of it. Choose a title similar to previous releases (e.g. "MacVim Snapshot 155"), and paste in the commit message to the descriptions. By default, Travis CI will make a release from the tag for you if you don't do it, but doing it this way allows you to customize it (Pasting the commit message in allows the Markdown to get formatted nicely) and make it look nice.
- - Travis CI automatically deploys the built dmg file to GitHub releases https://github.com/macvim-dev/macvim/releases/latest
+ - Go to the [Tags](https://github.com/macvim-dev/macvim/tags) page and find the tag you made and create a release out of it. Choose a title similar to previous releases (e.g. "MacVim Snapshot 155"), and paste in the commit message to the descriptions. 
+ - [GitHub Actions CI](https://github.com/macvim-dev/macvim/actions?query=event%3Apush) will create an artifact under the tag. Download it, sign / notarize the app, and upload the dmg to the release.
 
 ## Setup
 
