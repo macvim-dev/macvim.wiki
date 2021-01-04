@@ -44,19 +44,21 @@ and drag the MacVim icon into your `Applications` folder.
 
 #### Enabling extra features
 
-You can enable extra Vim features by passing the appropriate flags to `configure`.  These are the parameters to `configure` you are most likely to want to enable:
+You can enable extra Vim features by passing the appropriate flags to `configure`. You don't really need to turn on any flags unless there are specific features you want. These are the parameters to `configure` you may want to enable:
 
-*   All standard features (this is turned on by default): `--with-features=huge`
+*   All standard features (this is turned on by default and only for reference): `--with-features=huge`
 *   Cscope support: `--enable-cscope`
 *   Python interpreter: `--enable-pythoninterp`
 *   Ruby interpreter: `--enable-rubyinterp`
 *   Perl interpreter: `--enable-perlinterp`
-*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS=x86_64,arm64,..`, one
-    or more items separated by spaces)
-*   Mac OS X SDK version: `--with-macsdk=VER` (`VER=10.4,10.5,10.6,..`)
+*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. The one or more items have to be separated by spaces)
+*   Mac OS X SDK version: `--with-macsdk=VER` (`VER` examples: 10.4,10.5,10.6,…)
 *   Disable [Sparkle](https://sparkle-project.org) (auto-updater): `--disable-sparkle`
+*   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
 
 To see all available flags, type `./configure --help`.
+
+Easiest way to clean all configured results is by using `make distclean` which will remove all built binary and configuration and you can call `configure` again from a clean slate.
 
 ### How to debug MacVim
 
