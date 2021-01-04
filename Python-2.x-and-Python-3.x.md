@@ -97,17 +97,17 @@ You must build MacVim, Python 2.x and 3.x as the following way by yourself if yo
 
   Execute this vim script
 
-    function! s:py3_test()
-        py3 import time
-        py3 from ctypes import *
-        py3 lib = cdll.LoadLibrary("/usr/lib/libc.dylib")
-        py3 print(time.ctime(lib.time(0)))
-    endfunction
-    function! s:py_test()
-        py import time
-        py from ctypes import *
-        py lib = cdll.LoadLibrary("/usr/lib/libc.dylib")
-        py print(time.ctime(lib.time(0)))
-    endfunction
-    call s:py3_test()
-    call s:py_test()
+      function! s:py3_test()
+          py3 import time
+          py3 from ctypes import *
+          py3 lib = cdll.LoadLibrary("/usr/lib/libc.dylib")
+          py3 print(time.ctime(lib.time(0)))
+      endfunction
+      function! s:py_test()
+          py import time
+          py from ctypes import *
+          py lib = cdll.LoadLibrary("/usr/lib/libc.dylib")
+          py print(time.ctime(lib.time(0)))
+      endfunction
+      call s:py3_test()
+      call s:py_test()
