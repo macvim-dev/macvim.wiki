@@ -40,7 +40,7 @@ You must build MacVim, Python 2.x and 3.x as the following way by yourself if yo
           /Users/foo/.pyenv/versions/2.7.11/lib/libpython2.7.dylib (compatibility version 2.7.0, current version 2.7.0)
           /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
 
-`libpython2.7.dylib` should be included in the result.
+  `libpython2.7.dylib` should be included in the result.
 
 - Install python 3.6.x
 
