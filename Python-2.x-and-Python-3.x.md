@@ -23,77 +23,79 @@ You must build MacVim, Python 2.x and 3.x as the following way by yourself if yo
 
 - Install python 2.7.x
 
-Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
+  Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
 
-    $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
-        LDSHARED="clang -bundle" \
-        LDCXXSHARED="clang++ -bundle" \
-        BLDSHARED="clang -bundle -lpython2.7" \
-        pyenv install 2.7.11
+      $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
+          LDSHARED="clang -bundle" \
+          LDCXXSHARED="clang++ -bundle" \
+          BLDSHARED="clang -bundle -lpython2.7" \
+          pyenv install 2.7.11
 
 - Verify python 2.7.x
 
-Use otool to verify the binary.
+  Use otool to verify the binary.
 
-    $ otool -L $HOME/.pyenv/versions/2.7.11/lib/python2.7/lib-dynload/_ctypes.so
-    /Users/foo/.pyenv/versions/2.7.11/lib/python2.7/lib-dynload/_ctypes.so:
-        /Users/foo/.pyenv/versions/2.7.11/lib/libpython2.7.dylib (compatibility version 2.7.0, current version 2.7.0)
-        /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
+      $ otool -L $HOME/.pyenv/versions/2.7.11/lib/python2.7/lib-dynload/_ctypes.so
+      /Users/foo/.pyenv/versions/2.7.11/lib/python2.7/lib-dynload/_ctypes.so:
+          /Users/foo/.pyenv/versions/2.7.11/lib/libpython2.7.dylib (compatibility version 2.7.0, current version 2.7.0)
+          /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
 
 `libpython2.7.dylib` should be included in the result.
 
 - Install python 3.6.x
 
-Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
+  Use pyenv. It requires in order to use Python 2.x and 3.x interface in MacVim, it doesn't mean that you have to use this pyenv for you Python runtime.
 
-    $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
-        LDSHARED="clang -bundle" \
-        LDCXXSHARED="clang++ -bundle" \
-        BLDSHARED="clang -bundle -lpython3.6m" \
-        pyenv install 3.6.0
+      $ PYTHON_CONFIGURE_OPTS="--enable-shared" \
+          LDSHARED="clang -bundle" \
+          LDCXXSHARED="clang++ -bundle" \
+          BLDSHARED="clang -bundle -lpython3.6m" \
+          pyenv install 3.6.0
 
 - Verify python 3.6.x
 
-Use otool to verify the binary.
+  Use otool to verify the binary.
 
-    $ otool -L $HOME/.pyenv/versions/3.6.0/lib/python3.6/lib-dynload/_ctypes.cpython-36m-darwin.so
-    /Users/foo/.pyenv/versions/3.6.0/lib/python3.6/lib-dynload/_ctypes.cpython-36m-darwin.so:
-            /Users/foo/.pyenv/versions/3.6.0/lib/libpython3.6m.dylib (compatibility version 3.6.0, current version 3.6.0)
-            /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
+      $ otool -L $HOME/.pyenv/versions/3.6.0/lib/python3.6/lib-dynload/_ctypes.cpython-36m-darwin.so
+      /Users/foo/.pyenv/versions/3.6.0/lib/python3.6/lib-dynload/_ctypes.cpython-36m-darwin.so:
+              /Users/foo/.pyenv/versions/3.6.0/lib/libpython3.6m.dylib (compatibility version 3.6.0, current version 3.6.0)
+              /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1226.10.1)
 
-`libpython3.6m.dylib` should be included in the result.
+  `libpython3.6m.dylib` should be included in the result.
 
 - Install MacVim with the option
 
-Use the official MacVim Homebrew formula with the option.
+  Currently, the officially supported way is to manually build MacVim by following the instructions at https://github.com/macvim-dev/macvim/wiki/Building and pass the `--with-properly-linked-python2-python3` flag when calling `./configure`.
 
-    $ brew tap macvim-dev/macvim
-    $ brew install --HEAD macvim-dev/macvim/macvim --with-properly-linked-python2-python3
+  (*Deprecated*) There used to a maintained Homebrew tap that you could use. The tap is currently unmaintained, but to use it, you could do the following:
+
+      $ brew tap macvim-dev/macvim
+      $ brew install --HEAD macvim-dev/macvim/macvim --with-properly-linked-python2-python3
 
 - Verify
 
-Check version output
+  Check version output
 
-    $ /usr/local/Cellar/macvim/HEAD/bin/vim --version|grep python
-    +cscope          +lispindent      +python/dyn      +viminfo
-    +cursorbind      +listcmds        +python3/dyn     +vreplace
+      $ /usr/local/Cellar/macvim/HEAD/bin/vim --version|grep python
+      +cscope          +lispindent      +python/dyn      +viminfo
+      +cursorbind      +listcmds        +python3/dyn     +vreplace
 
-Both `+python/dyn` and `+python3/dyn` should be here.
+  Both `+python/dyn` and `+python3/dyn` should be here.
 
 - Sample setting
 
-This setting is just sample, and it just uses the pyenv Python runtime what we used to build MacVim. The path is vary with your system.
+  This setting is just sample, and it just uses the pyenv Python runtime what we used to build MacVim. The path is vary with your system.
 
-`.vimrc`
+  `.vimrc`
 
-    set pythonhome=$HOME/.pyenv/versions/2.7.11
-    set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
-    set pythonthreehome=$HOME/.pyenv/versions/3.6.0
-    set pythonthreedll=$HOME/.pyenv/versions/3.6.0/lib/libpython3.6m.dylib
+      set pythonhome=$HOME/.pyenv/versions/2.7.11
+      set pythondll=$HOME/.pyenv/versions/2.7.11/lib/libpython2.7.dylib
+      set pythonthreehome=$HOME/.pyenv/versions/3.6.0
+      set pythonthreedll=$HOME/.pyenv/versions/3.6.0/lib/libpython3.6m.dylib
 
 - Test
 
-Execute this vim script
+  Execute this vim script
 
     function! s:py3_test()
         py3 import time
