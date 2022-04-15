@@ -6,7 +6,7 @@ For installing MacVim, it's recommended to use the official binary releases. See
 
 Open up Terminal and type (this requires that you have Git installed):
 
-    $ git clone git://github.com/macvim-dev/macvim.git
+    $ git clone https://github.com/macvim-dev/macvim.git
 
 (If you do not have Git installed the "Zip" button under the "Code" tab lets you download an archive containing the source code.)
 
@@ -17,7 +17,7 @@ First clone the repo as above, then `configure` with the flags you want, e.g.:
 
     $ cd macvim/src
     $ ./configure --enable-rubyinterp \
-                  --enable-pythoninterp \
+                  --enable-python3interp \
                   --enable-perlinterp \
                   --enable-cscope
 
@@ -48,7 +48,7 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 
 *   All standard features (this is turned on by default and only for reference): `--with-features=huge`
 *   Cscope support: `--enable-cscope`
-*   Python interpreter: `--enable-pythoninterp`
+*   Python interpreter: `--enable-python3interp`
 *   Ruby interpreter: `--enable-rubyinterp`
 *   Perl interpreter: `--enable-perlinterp`
 *   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. The one or more items have to be separated by spaces)
