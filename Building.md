@@ -48,13 +48,23 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 
 *   All standard features (this is turned on by default and only for reference): `--with-features=huge`
 *   Cscope support: `--enable-cscope`
-*   Python interpreter: `--enable-python3interp`
-*   Ruby interpreter: `--enable-rubyinterp`
-*   Perl interpreter: `--enable-perlinterp`
-*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. The one or more items have to be separated by spaces)
+*   Scripting support
+    *   Python interpreter: `--enable-python3interp`
+    *   Ruby interpreter: `--enable-rubyinterp`
+    *   Perl interpreter: `--enable-perlinterp`
+    *   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
+*   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. To build universal binary, separate the different values with space, e.g. `--with-macarchs="x86_64 arm64"`)
 *   Mac OS X SDK version: `--with-macsdk=VER` (`VER` examples: 10.4,10.5,10.6,…)
-*   Disable [Sparkle](https://sparkle-project.org) (auto-updater): `--disable-sparkle`
-*   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
+*   [Sparkle](https://sparkle-project.org) (this is the software updater MacVim uses to keep itself up to date):
+    *   Disable Sparkle: `--disable-sparkle`
+    *   Use Sparkle 1. By default MacVim uses Sparkle 2, which has higher OS requirements than Sparkle 1.
+        1. First, change the `Sparkle.framework` symlink: `ln -fsh Sparkle_1.framework src/MacVim/Sparkle.framework`
+        2. Run configure with `--enable-sparkle-1`
+*   Optional libraries
+    *   Enable/Disable gettext (localization). It should be enabled by default (if gettext exists): `--enable-nls` / `--disable-nls`
+    *   Enable/Disable sodium (encryption support). It should be enabled by default (if sodium exists): `--enable-libsodium` / `--disable-libsodium`
+    *   Use Homebrew libraries (e.g. gettext/libsodium) on Apple Silicon: `--with-local-dir=/opt/homebrew`
+
 
 To see all available flags, type `./configure --help`.
 
