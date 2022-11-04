@@ -56,7 +56,7 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 *   macOS build configuration:
     *   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. To build universal binary, separate the different values with space, e.g. `--with-macarchs="x86_64 arm64"`)
     *   macOS SDK version: `--with-macsdk=$VER` (`$VER` examples: 10.15,13.0,…)
-    *   macOS deployment target (the minimum macOS version that can run this): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
+    *   macOS deployment target (the minimum macOS version that can run the built app): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
         *   Example (targeting 10.13): `MACOSX_DEPLOYMENT_TARGET=10.13 ./configure; MACOSX_DEPLOYMENT_TARGET=10.13 make`.
 *   [Sparkle](https://sparkle-project.org) (this is the software updater MacVim uses to keep itself up to date):
     *   Disable Sparkle: `--disable-sparkle`
