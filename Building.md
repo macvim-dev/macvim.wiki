@@ -48,12 +48,12 @@ You can enable extra Vim features by passing the appropriate flags to `configure
 
 *   All standard features (this is turned on by default and only for reference): `--with-features=huge`
 *   Cscope support: `--enable-cscope`
-*   Scripting support
+*   Scripting support:
     *   Python interpreter: `--enable-python3interp`
     *   Ruby interpreter: `--enable-rubyinterp`
     *   Perl interpreter: `--enable-perlinterp`
     *   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
-*   macOS build configuration
+*   macOS build configuration:
     *   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. To build universal binary, separate the different values with space, e.g. `--with-macarchs="x86_64 arm64"`)
     *   macOS SDK version: `--with-macsdk=$VER` (`$VER` examples: 10.15,13.0,…)
     *   macOS deployment target (the minimum macOS version that can run this): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
