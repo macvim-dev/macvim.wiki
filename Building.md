@@ -16,10 +16,7 @@ Open up Terminal and type (this requires that you have Git installed):
 First clone the repo as above, then `configure` with the flags you want, e.g.:
 
     $ cd macvim/src
-    $ ./configure --enable-rubyinterp \
-                  --enable-python3interp \
-                  --enable-perlinterp \
-                  --enable-cscope
+    $ ./configure
 
 **Note**: On Mac OS X versions where `gcc` is not an alias for `clang` (such as 10.7 or 10.8) you must set the environment variable `CC=clang` before calling `configure`, e.g. type `CC=clang ./configure` and then add any flags to `configure`.  If you want to build with `clang` on earlier platforms then you _have_ to switch `vim/MacVim/MacVim.xcodeproj` to clang too, else IPC between backend and GUI won't work.
 
@@ -41,6 +38,13 @@ To install MacVim, type
 
 and drag the MacVim icon into your `Applications` folder.
 
+#### Using Xcode to build
+
+If you are making changes to MacVim, it could be easier to build/test MacVim from within Xcode instead of invoking `make`. Simply open `src/MacVim/MacVim.xcodeproj` and build from there.
+
+*Note*: You *have* to build Vim  separately first before you can build the xcodeproj file, as MacVim.xcodeproj assumes that the Vim binary already exists. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you have to build Vim separately before building the xcodeproj. You can build Vim by running the following:
+
+    $ cd src; make Vim
 
 #### Enabling extra features
 
@@ -75,7 +79,7 @@ Easiest way to clean all configured results is by using `make distclean` which w
 
 ### How to debug MacVim
 
-If you would like to debug MacVim using Xcode, you first have to build Vim using `make` (see above). After you build the Vim binary, open `src/MacVim/MacVim.xcodeproj` and you can build, run, and debug MacVim code from within Xcode. See [this document](https://github.com/macvim-dev/macvim/edit/master/src/MacVim/README) for more info of how the code is structured.
+If you would like to debug MacVim using Xcode, you first have to build Vim using `make Vim`, then open `src/MacVim/MacVim.xcodeproj` and you can build, run, and debug MacVim code from within Xcode. See [above](#using-xcode-to-build). Also, see [this document](https://github.com/macvim-dev/macvim/edit/master/src/MacVim/README) for more info of how the code is structured.
 
 If you would like to debug the Vim process instead (MacVim hosts each window in a separate Vim process and talks to them via Distributed Objects), do the following for best results:
 
