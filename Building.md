@@ -89,3 +89,9 @@ If you would like to debug the Vim process instead (MacVim hosts each window in 
 4. Find out the PID of the Vim process by running the following in the MacVim source folder: ``ps aux | grep "`pwd`.*/Contents/MacOS/Vim" | grep -v grep``. The first number you see is the PID.
 5. In Xcode (it should already be debugging MacVim itself), select Debug → Attach to Process by PID or Name, and paste in the PID of Vim.
 6. Xcode should now be able to debug and set breakpoints within the Vim process.
+
+For simplicity and efficiency, you can combine step 4 and 5 instead a single convenient command:
+
+```bash
+ps aux | grep "`pwd`.*/Vim" | grep -v grep | cut -w -f 2 | tee /dev/tty | pbcopy && osascript -e "tell application \"Xcode\" to attach active workspace document to process identifier `pbpaste` suspended false"
+```
