@@ -87,8 +87,7 @@ If you would like to debug the Vim process instead (MacVim hosts each window in 
 2. Turn off QuickStart in Advanced Preferences. When that option is on there is a shadow Vim process which makes it more annoying to figure out one is the one you want to debug.
 3. Run MacVim from Xcode, wait for the Vim window to show up.
 4. Find out the PID of the Vim process by running the following in the MacVim source folder: ``ps aux | grep "`pwd`.*/Contents/MacOS/Vim" | grep -v grep``. The first number you see is the PID.
-5. In Xcode (it should already be debugging MacVim itself), select Debug → Attach to Process by PID or Name, and paste in the PID of Vim.
-6. Xcode should now be able to debug and set breakpoints within the Vim process.
+5. In Xcode (it should already be debugging MacVim itself), select Debug → Attach to Process by PID or Name, and paste in the PID of Vim. Xcode should now be able to debug and set breakpoints within the Vim process.
 
 For simplicity and efficiency, you can combine step 4 and 5 instead a single convenient command:
 
