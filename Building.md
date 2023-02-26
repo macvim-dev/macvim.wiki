@@ -48,7 +48,7 @@ If you are making changes to MacVim, it could be easier to build/test MacVim fro
 
 #### Legacy builds (macOS 10.9 - 10.12)
 
-If you are building for legacy macOS versions (10.9 - 10.12), they should still work but some features may be missing. In particular, only Sparkle 1 is supported. Make sure you either disable Sparkle or configure MacVim to use Sparkle 1 (see below instructions), as the default (Sparkle 2) will not work as it requires 10.13 or above. 
+If you are building for legacy macOS versions (10.9 - 10.12), they should still work but some features may be missing. In particular, only Sparkle 1 is supported. Make sure you either disable Sparkle or configure MacVim to use Sparkle 1 (see below instructions), as the default (Sparkle 2) will not work as it requires 10.13 or above. If you used the `--disable-sparkle` option, make sure you do the recommended step to remove `Sparkle.framework` from the output app because Sparkle 2 would fail the app launch as it's configured to only run on 10.13+.
 
 #### Enabling extra features
 
@@ -67,7 +67,9 @@ You can enable extra Vim features by passing the appropriate flags to `configure
     *   macOS deployment target (the minimum macOS version that can run the built app): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
         *   Example (targeting 10.13): `MACOSX_DEPLOYMENT_TARGET=10.13 ./configure; MACOSX_DEPLOYMENT_TARGET=10.13 make`.
 *   [Sparkle](https://sparkle-project.org) (this is the software updater MacVim uses to keep itself up to date):
-    *   Disable Sparkle: `--disable-sparkle`
+    *   Disable Sparkle:
+        1. Run configure with `--disable-sparkle`. Build as normal.
+        2. After you have finished building, it's recommended you remove the `src/MacVim/build/Release/MacVim.app/Contents/Frameworks/Sparkle.framework` folder manually. The framework is copied over to MacVim but it is not used at all and it's safe to remove. We may make it so that the build script will automatically remove it in the future.
     *   Use Sparkle 1. By default MacVim uses Sparkle 2, which has higher OS requirements than Sparkle 1.
         1. First, change the `Sparkle.framework` symlink: `ln -fsh Sparkle_1.framework src/MacVim/Sparkle.framework`
         2. Run configure with `--enable-sparkle-1`
