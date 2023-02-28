@@ -14,7 +14,7 @@ To merge from upstream, add both the Vim (use the remote name `vim` to be consis
 
 ## Caveats
 
-Most merges will result in merge conflicts and need some cleanups. Some caveats to pay attention to:
+Some merges will result in merge conflicts and need some cleanups. Some caveats to pay attention to:
 * While annoying, the committer should review at least the descriptions of every single change in Vim to watch out for potential gotchas. Sometimes there are important changes that introduce subtle bugs while not generating merge conflicts, and human eyes is still the best way to catch such issues. A good command to run is to `git log --reverse origin/master..vim/master | vim -` to get a list of commits to review.
 * A lot of MacVim-specific code are wrapped under `FEAT_GUI_MACVIM`, and merge conflicts tend to be changes around those places as the contexts around the code blocks have changed. Watch out for refactored code as Git doesn't do a good job tracking those so if you see mass deletions/additions, make sure the MacVim-specific changes make it across as well.
 * Files that need special handling:
