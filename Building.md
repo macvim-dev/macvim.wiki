@@ -93,7 +93,7 @@ If you would like to debug MacVim using Xcode, you first have to build Vim using
 If you would like to debug the Vim process instead (MacVim hosts each window in a separate Vim process and talks to them via Distributed Objects), do the following for best results:
 
 1. See "Debugging support" above for how to configure MacVim to be built with debugging symbols without optimizations.
-  * Alternatively, if you don't want to re-run configure, build using `make "CFLAGS=-O0 -g3" XCODEFLAGS="-configuration Debug"`.
+   * Alternatively, if you don't want to re-run configure, build using `make "CFLAGS=-O0 -g3" XCODEFLAGS="-configuration Debug"`.
 2. Turn off QuickStart in Advanced Preferences. When that option is on there is a shadow Vim process which makes it more annoying to figure out one is the one you want to debug.
 3. Run MacVim from Xcode, wait for the Vim window to show up.
 4. Find out the PID of the Vim process by running the following in the MacVim source folder: ``ps aux | grep "`pwd`.*/Contents/MacOS/Vim" | grep -v grep``. The first number you see is the PID.
