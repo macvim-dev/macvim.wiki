@@ -72,10 +72,14 @@ You can enable extra Vim features by passing the appropriate flags to `configure
     *   Use Sparkle 1. By default MacVim uses Sparkle 2, which has higher OS requirements than Sparkle 1.
         1. First, change the `Sparkle.framework` symlink: `ln -fsh Sparkle_1.framework src/MacVim/Sparkle.framework`
         2. Run configure with `--enable-sparkle-1`
-*   Optional libraries
+*   Optional libraries:
     *   Enable/Disable gettext (localization). It should be enabled by default (if gettext exists): `--enable-nls` / `--disable-nls`
     *   Enable/Disable sodium (encryption support). It should be enabled by default (if sodium exists): `--enable-libsodium` / `--disable-libsodium`
     *   Use Homebrew libraries (e.g. gettext/libsodium) on Apple Silicon: `--with-local-dir=/opt/homebrew`
+*   Debugging support:
+    *   Build Vim with debugging info / without optimizations: Set `CFLAGS="-g3 -O0"` when calling configure.
+    *   Build MacVim in Debug configuration when built from command-line: `--with-xcodecfg=Debug`.
+    *   To combine both: `CFLAGS="-g3 -O0" ./configure --with-xcodecfg=Debug`
 
 
 To see all available flags, type `./configure --help`.
@@ -88,7 +92,8 @@ If you would like to debug MacVim using Xcode, you first have to build Vim using
 
 If you would like to debug the Vim process instead (MacVim hosts each window in a separate Vim process and talks to them via Distributed Objects), do the following for best results:
 
-1. Build using `make "CFLAGS=-O0 -g" XCODEFLAGS="-configuration Debug"` to build Vim without optimizations, and to build a debug Xcode build.
+1. See "Debugging support" above for how to configure MacVim to be built with debugging symbols without optimizations.
+  * Alternatively, if you don't want to re-run configure, build using `make "CFLAGS=-O0 -g3" XCODEFLAGS="-configuration Debug"`.
 2. Turn off QuickStart in Advanced Preferences. When that option is on there is a shadow Vim process which makes it more annoying to figure out one is the one you want to debug.
 3. Run MacVim from Xcode, wait for the Vim window to show up.
 4. Find out the PID of the Vim process by running the following in the MacVim source folder: ``ps aux | grep "`pwd`.*/Contents/MacOS/Vim" | grep -v grep``. The first number you see is the PID.
