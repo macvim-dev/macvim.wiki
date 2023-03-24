@@ -27,6 +27,14 @@ Some merges will result in merge conflicts and need some cleanups. Some caveats 
 
 It's also sometimes easier to merge small amounts of Vim commits one at a time (e.g. 100-200 commits) instead of all at once if MacVim is a little behind.
 
+## ⚠️ Be aware of accidentally closed issues after a merge
+
+GitHub allows commits to automatically close issues via the "close #XXXX" markers in commit messages. Unfortunately, this feature is not configurable at all as of this writing and cannot be turned off. If upstream Vim used this to close an issue, it would be referring to an issue in Vim, but the moment we merge the commit in GitHub will try to close a random unrelated issue of the same number in MacVim as well.
+
+There is no easy way to work around this issue, because we don't want to rewrite Vim's history to remove the issue markers (as that will change the commit hash). After you have pushed a merge, you should visit https://github.com/macvim-dev/macvim/issues?q=sort%3Aupdated-desc+ to see if there are any recently updated issues, and if some issues were accidentally closed, just go and manually re-open.
+
+See https://github.com/orgs/community/discussions/17308
+
 # Future
 
 Long term, MacVim should try to minimize the change from Vim, to make each merge easier and less error-prone. As of this writing (2020-01-14) there are ~2000 lines of diff for all of Vim's C code (`src/*.c`). Possible ways to improve the situation:
