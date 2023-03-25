@@ -33,6 +33,16 @@ GitHub allows commits to automatically close issues via the "close #XXXX" marker
 
 There is no easy way to work around this issue, because we don't want to rewrite Vim's history to remove the issue markers (as that will change the commit hash). After you have pushed a merge, you should visit https://github.com/macvim-dev/macvim/issues?q=sort%3Aupdated-desc+ to see if there are any recently updated issues, and if some issues were accidentally closed, just go and manually re-open.
 
+Usually, Vim issue numbers are much larger than MacVim issue numbers and we will be fine. You could manually check what issues are referenced when doing an upstream merge by doing the following:
+
+    git log master..vim/master | grep -o "#\d\+" | sort -Vr
+
+Then compare that with the largest issue number in MacVim:
+
+    curl -L "https://api.github.com/repos/macvim-dev/macvim/issues?per_page=1" | jq ".[0].number"
+
+If the referenced issues are all larger than MacVim's largest issue number, then we will be fine.
+
 See https://github.com/orgs/community/discussions/17308
 
 # Future
