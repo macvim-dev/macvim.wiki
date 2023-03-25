@@ -39,7 +39,7 @@ Usually, Vim issue numbers are much larger than MacVim issue numbers and we will
 
 Then compare that with the largest issue number in MacVim:
 
-    curl -L "https://api.github.com/repos/macvim-dev/macvim/issues?per_page=1" | jq ".[0].number"
+    curl -sL "https://api.github.com/repos/macvim-dev/macvim/issues?per_page=1" | jq ".[0].number"
 
 If the referenced issues are all larger than MacVim's largest issue number, then we will be fine.
 
