@@ -1,4 +1,12 @@
-# Deployment
+# Making a release
+
+## Preparations
+
+Before making a new release, make sure to manually test on x86_64 and arm64, as well as across different macOS versions.
+
+Also, it's a good idea to merge from upstream (see [[Merging-from-upstream-Vim]]) at least a few days before the final release. This makes sure we have the most up-to-date Vim, while we can monitor and see if there are any glaring issues with Vim like crashes that would block a release.
+
+Also, double check if we have upstream dependencies (e.g. Sparkle) that we should update to, and check that if scripting languages like Python have been updated to a new versions.
 
 ## Deploy [![Build Status](https://travis-ci.org/macvim-dev/macvim.svg?branch=master)](https://travis-ci.org/macvim-dev/macvim)
 
@@ -16,12 +24,3 @@
  - [GitHub Actions CI](https://github.com/macvim-dev/macvim/actions?query=event%3Apush) will create an artifact under the tag. Download it, sign / notarize the app, and upload the dmg to the release.
  - Once the release is in a good shape, do `git push origin` to push the commit to master itself. After doing this you should not change anything in the release anymore. If a regression happens, just push a new release to revert the change.
  - Update Sparkle's appcast xml file so updater will start pointing to the release.
-
-## Setup
-
- - Refer to http://docs.travis-ci.com/user/deployment/releases/
- - Update `.travis.yml` in `master` branch
-   - Use travis command if you need to update `api_key`, but it will reformat the all file, just please update `api_key:`.
-```
-    $ travis setup releases
-```
