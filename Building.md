@@ -63,9 +63,9 @@ You can enable extra Vim features by passing the appropriate flags to `configure
     *   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
 *   macOS build configuration:
     *   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. To build universal binary, separate the different values with space, e.g. `--with-macarchs="x86_64 arm64"`)
-    *   macOS SDK version: `--with-macsdk=$VER` (`$VER` examples: 10.15,13.0,…). The SDK needs to be installed. If you want to use older SDKs than the one bundled in Xcode, you can copy them from older versions of Xcode into `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`.
     *   macOS deployment target (the minimum macOS version that can run the built app): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
         *   Example (targeting 10.13): `MACOSX_DEPLOYMENT_TARGET=10.13 ./configure; MACOSX_DEPLOYMENT_TARGET=10.13 make`.
+    *   macOS SDK version: `--with-macsdk=$VER` (`$VER` examples: 10.15,13.0,…). The SDK needs to be installed. If you want to use older SDKs than the one bundled in Xcode, you can copy them from older versions of Xcode into `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`. You can use `otool -l src/MacVim/build/Release/MacVim.app/Contents/MacOS/*Vim | grep sdk` to confirm that it's built using the correct SDK.
 *   [Sparkle](https://sparkle-project.org) (this is the software updater MacVim uses to keep itself up to date):
     *   Disable Sparkle:
         1. Run configure with `--disable-sparkle`. Build as normal.
