@@ -50,6 +50,8 @@ If you are making changes to MacVim, it could be easier to build/test MacVim fro
 
 If you are building for legacy macOS versions (10.9 - 10.12), they should still work but some features may be missing. In particular, only Sparkle 1 is supported. Make sure you either disable Sparkle or configure MacVim to use Sparkle 1 (see below instructions), as the default (Sparkle 2) will not work as it requires 10.13 or above.
 
+Also, note that currently MacVim is only build-able with Xcode 7 or above (due to usage of new Objective C features),  which is only available for macOS 10.11. If you want to build a binary for 10.9 - 10.10, you will need to build it on macOS 10.11 or newer, but set the deployment target to 10.9.
+
 #### Enabling extra features
 
 You can enable extra Vim features by passing the appropriate flags to `configure`. You don't really need to turn on any flags unless there are specific features you want. These are the parameters to `configure` you may want to enable:
