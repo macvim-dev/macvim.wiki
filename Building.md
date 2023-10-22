@@ -44,7 +44,7 @@ If you are making changes to MacVim, it could be easier to build/test MacVim fro
 
 If you have an older version of Xcode that refuses to open the xcodeproj file, you can open `src/MacVim/MacVim_xcode7.xcodeproj` instead.
 
-*Note*: You *have* to build MacVim on the command-line using the Makefile once before you try to build in Xcode. This is because the MacVim.xcodeproj build it the last step in the build chain, and relies on Vim having been built separately, and a `runtime_folder_list.xcfilelist` to be populated by the build. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you have to build Vim separately before building the xcodeproj. You can build Vim by running the following:
+*Note*: You *have* to build MacVim on the command-line using the Makefile once before you try to build in Xcode. This is because the MacVim.xcodeproj build is the last step in the build chain, and relies on Vim having been built separately, and a `runtime_folder_list.xcfilelist` to be populated by the build. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you also have to build Vim separately before building the xcodeproj. You can build Vim by running the following:
 
     $ cd src; make Vim
 
