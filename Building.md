@@ -42,7 +42,7 @@ and drag the MacVim icon into your `Applications` folder.
 
 If you are making changes to MacVim, it could be easier to build/test MacVim from within Xcode instead of invoking `make`. Simply open `src/MacVim/MacVim.xcodeproj` and build from there. This will also default to building in Debug instead of Release (which `make` builds in).
 
-If you have an older version of Xcode that refuses to open the xcodeproj file, you can open `src/MacVim/MacVim_xcode7.xcodeproj` instead.
+If you have an older version of Xcode (older than Xcode 12) that refuses to open the xcodeproj file, you can open `src/MacVim/MacVim_xcode8.xcodeproj` instead. The xib files are built for the Xcode 8 format, so if you use Xcode 7 you have to manually convert them before you build them.
 
 *Note*: You *have* to build MacVim on the command-line using the Makefile once before you try to build in Xcode. This is because the MacVim.xcodeproj build is the last step in the build chain, and relies on Vim having been built separately, and a `runtime_folder_list.xcfilelist` to be populated by the build. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you also have to build Vim separately before building the xcodeproj. You can build Vim by running the following:
 
@@ -52,7 +52,7 @@ If you have an older version of Xcode that refuses to open the xcodeproj file, y
 
 If you are building for legacy macOS versions (10.9 - 10.12), they should still work but some features may be missing. In particular, only Sparkle 1 is supported. Make sure you either disable Sparkle or configure MacVim to use Sparkle 1 (see below instructions), as the default (Sparkle 2) will not work as it requires 10.13 or above.
 
-Also, note that currently MacVim is only build-able with Xcode 7 or above (due to usage of new Objective C features),  which is only available for macOS 10.11. If you want to build a binary for 10.9 - 10.10, you will need to build it on macOS 10.11 or newer, but set the deployment target to 10.9.
+Also, note that currently MacVim is only build-able with Xcode 8 or above (due to usage of new Objective C features, and xib files saved in Xcode 8 formats),  which is only available for macOS 10.11. If you want to build a binary for 10.9 - 10.10, you will need to build it on macOS 10.11 or newer, but set the deployment target to 10.9.
 
 #### Enabling extra features
 
