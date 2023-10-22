@@ -1,4 +1,4 @@
-### Building MacVim
+## Building MacVim
 
 For installing MacVim, it's recommended to use the official binary releases. See [[Installing]]. Below are instructions for building MacVim if you would like to modify it.
 
