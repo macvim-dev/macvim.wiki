@@ -4,7 +4,7 @@ For installing MacVim, it's recommended to use the official binary releases. See
 
 ### Minimum Requirements
 
-In order to build MacVim, you have to be on macOS 10.11, using Xcode 8. See [Legacy builds (macOS 10.9 - 10.12)](https://github.com/macvim-dev/macvim/wiki/Building/_edit#legacy-builds-macos-109---1012) below for more info if you are using older versions of macOS.
+In order to build MacVim, you have to be on macOS 10.11, using Xcode 8. See [[Legacy builds (macOS 10.9 - 10.12)]] below for more info if you are using older versions of macOS.
 
 ### How to get the MacVim source code
 
