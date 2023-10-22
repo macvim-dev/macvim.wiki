@@ -94,7 +94,7 @@ To see all available flags, type `./configure --help`.
 
 Easiest way to clean all configured results is by using `make distclean` which will remove all built binary and configuration and you can call `configure` again from a clean slate.
 
-### How to debug MacVim
+## Debugging MacVim
 
 If you would like to debug MacVim using Xcode, you first have to build Vim using `make Vim`, then open `src/MacVim/MacVim.xcodeproj` and you can build, run, and debug MacVim code from within Xcode. See [above](#using-xcode-to-build). Also, see [this document](https://github.com/macvim-dev/macvim/edit/master/src/MacVim/README) for more info of how the code is structured.
 
