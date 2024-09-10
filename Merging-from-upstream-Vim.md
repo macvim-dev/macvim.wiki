@@ -45,6 +45,12 @@ If the referenced issues are all larger than MacVim's largest issue number, then
 
 See https://github.com/orgs/community/discussions/17308
 
+# Interesting changes to include for release notes
+
+Interesting changes in Vim should be included in MacVim release notes for users who don't pay close attention to Vim development to be able to tell what changed. Generally, features and important bug fixes should be included. It's also useful to mention most newly included options, commands, functions, and bundled plugins.
+
+The list of new commands and functions can be obtained by diff'ing `doc/index.txt` (under `ex-cmd-index`) and `doc/usr_41.txt` (under `function-list`). New bundled plugins can be found by looking at `runtime/pack/dist/opt`.
+
 # Future
 
 Long term, MacVim should try to minimize the change from Vim, to make each merge easier and less error-prone. As of this writing (2020-01-14) there are ~2000 lines of diff for all of Vim's C code (`src/*.c`). Possible ways to improve the situation:
