@@ -20,7 +20,8 @@ Also, double check if we have upstream dependencies (e.g. Sparkle) that we shoul
 
    - **Don't use `git push origin --tags`**!
 
- - Go to the [Tags](https://github.com/macvim-dev/macvim/tags) page and find the tag you made and create a release out of it. Choose a title similar to previous releases (e.g. "MacVim Snapshot 155"), and paste in the commit message to the descriptions. Clean up the message and add screenshots / videos as needed to make it look good. Do the following additions to make the release notes look nice:
+ - Go to the [Tags](https://github.com/macvim-dev/macvim/tags) page and find the tag you made and create a release out of it. Choose a title similar to previous releases (e.g. "MacVim r179"), and paste in the commit message to the descriptions. Clean up the message and add screenshots / videos as needed to make it look good. Do the following additions to make the release notes look nice:
+   - You can find past release notes by doing `for i in {161..173}; do git log-message snapshot-$i > release-$i.md; done` and `for i in {174..180}; do git log-message release-$i > release-$i.md; done`
    - For interesting changes in Vim to include in release notes, see [Interesting changes to include for release notes](https://github.com/macvim-dev/macvim/wiki/Merging-from-upstream-Vim#interesting-changes-to-include-for-release-notes).
    - Wrap the "Compatibility" section under a `<details><summary>Compatibility</summary> ... </details>` block so they don't waste space.
    - Put the following download badge near the top (replace "176" with the current release number):
