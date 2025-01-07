@@ -42,13 +42,17 @@ To install MacVim, type
 
 and drag the MacVim icon into your `Applications` folder.
 
+#### Clean and rebuild
+
+To clean and rebuild, you can use `make clean ; make`. If you want to do a more thorough clean and re-configure from scratch, you can use `make distclean` to destroy everything and start from scratch.
+
 #### Using Xcode to build
 
 If you are making changes to MacVim, it could be easier to build/test MacVim from within Xcode instead of invoking `make`. Simply open `src/MacVim/MacVim.xcodeproj` and build from there. This will also default to building in Debug instead of Release (which `make` builds in).
 
 If you have an older version of Xcode (older than Xcode 12) that refuses to open the xcodeproj file, you can open `src/MacVim/MacVim_xcode8.xcodeproj` instead. The xib files are built for the Xcode 8 format, so if you use Xcode 7 you have to manually convert them before you build them.
 
-*Note*: You *have* to build MacVim on the command-line using the Makefile once before you try to build in Xcode. This is because the MacVim.xcodeproj build is the last step in the build chain, and relies on Vim having been built separately, and a `runtime_folder_list.xcfilelist` to be populated by the build. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you also have to build Vim separately before building the xcodeproj. You can build Vim by running the following:
+*Note*: You *have* to build MacVim on the command-line using the Makefile once before you try to build in Xcode. This is because the MacVim.xcodeproj build is the last step in the build chain, and relies on Vim having been built separately, and a `runtime_folder_list.xcfilelist` to be populated by the build. Every time you modify Vim source code (e.g. `src/*.c` or `src/MacVim/gui_macvim.m`), you also have to build Vim separately before building the xcodeproj. You can do that by just running `make`, or build only Vim by running the following:
 
     $ cd src; make Vim
 
