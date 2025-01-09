@@ -66,13 +66,18 @@ Also, note that currently MacVim is only build-able with Xcode 8 or above (due t
 
 You can enable extra Vim features by passing the appropriate flags to `configure`. You don't really need to turn on any flags unless there are specific features you want. These are the parameters to `configure` you may want to enable:
 
-*   All standard features (this is turned on by default and only for reference): `--with-features=huge`
-*   Cscope support: `--enable-cscope`
-*   Scripting support:
-    *   Python interpreter: `--enable-python3interp`
-    *   Ruby interpreter: `--enable-rubyinterp`
-    *   Perl interpreter: `--enable-perlinterp`
-    *   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
+*   Vim binary only (does not affect the GUI app):
+    *   All standard features (this is turned on by default and only for reference): `--with-features=huge`
+    *   Cscope support: `--enable-cscope`
+    *   Scripting support:
+        *   Python interpreter: `--enable-python3interp`
+        *   Ruby interpreter: `--enable-rubyinterp`
+        *   Perl interpreter: `--enable-perlinterp`
+        *   Allow both Python 2 and 3 scripts to be run (see https://github.com/macvim-dev/macvim/wiki/Python-2.x-and-Python-3.x/): `--with-properly-linked-python2-python3`
+    *   Optional libraries:
+        *   Enable/Disable gettext (localization). It should be enabled by default (if gettext exists): `--enable-nls` / `--disable-nls`
+        *   Enable/Disable sodium (encryption support). It should be enabled by default (if sodium exists): `--enable-libsodium` / `--disable-libsodium`
+        *   Use Homebrew libraries (e.g. gettext/libsodium) on Apple Silicon: `--with-local-dir=/opt/homebrew`
 *   macOS build configuration:
     *   Universal binary: `--with-macarchs=ARCHS` (`ARCHS` examples: `x86_64`,`arm64`,…. To build universal binary, separate the different values with space, e.g. `--with-macarchs="x86_64 arm64"`)
     *   macOS deployment target (the minimum macOS version that can run the built app): Instead of a configure flag, set environment variable `MACOSX_DEPLOYMENT_TARGET=$VER` when running `configure` and `make` (`$VER` examples: 10.15, 13.0, …).
@@ -84,10 +89,6 @@ You can enable extra Vim features by passing the appropriate flags to `configure
     *   Use Sparkle 1. By default MacVim uses Sparkle 2, which has higher OS requirements than Sparkle 1.
         1. First, change the `Sparkle.framework` symlink: `ln -fsh Sparkle_1.framework src/MacVim/Sparkle.framework`
         2. Run configure with `--enable-sparkle-1`
-*   Optional libraries:
-    *   Enable/Disable gettext (localization). It should be enabled by default (if gettext exists): `--enable-nls` / `--disable-nls`
-    *   Enable/Disable sodium (encryption support). It should be enabled by default (if sodium exists): `--enable-libsodium` / `--disable-libsodium`
-    *   Use Homebrew libraries (e.g. gettext/libsodium) on Apple Silicon: `--with-local-dir=/opt/homebrew`
 *   Debugging support:
     *   Build Vim with debugging info / without optimizations: Set `CFLAGS="-g3 -O0"` when calling configure.
     *   Build MacVim in Debug configuration when built from command-line: `--with-xcodecfg=Debug`.
