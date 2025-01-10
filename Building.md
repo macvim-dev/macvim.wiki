@@ -117,3 +117,14 @@ For simplicity and efficiency, you can combine step 4 and 5 instead a single con
 ```bash
 ps aux | grep "`pwd`.*/Vim" | grep -v grep | cut -w -f 2 | tee /dev/tty | pbcopy && osascript -e "tell application \"Xcode\" to attach active workspace document to process identifier `pbpaste` suspended false"
 ```
+
+## MacVim Tests
+
+MacVim has two types of tests:
+
+1. Vim tests
+2. MacVim tests
+
+For (1), they are inherited from Vim upstream. MacVim exists as a fork of Vim, and the Vim tests allow us to verify that the Vim functionality still works as intended. These tests primarily test the functionality in the Vim binary itself. To run these tests, run `cd src; make test` in the terminal. For more information on Vim tests, refer to Vim documentation. For development purposes there is usually no need to run these tests locally as they mostly catch issues when a bad upstream merge happens.
+
+For (2), the MacVim tests are written using Apple's XCTest framework. These test the MacVim app binary, and exercise the MacVim GUI functionality and its integration with Vim. To run the tests, either run `cd src; make macvim-tests` in the terminal, or open `MacVim.xcodeproj` and build/run the tests directly from Xcode. The tests require MacVim to have been built first.
