@@ -14,6 +14,9 @@ Open up Terminal and type (this requires that you have Git installed):
 
 (If you do not have Git installed the "Zip" button under the "Code" tab lets you download an archive containing the source code.)
 
+If you want to check out a stable official release version, you can look for the list of Git tags that has the pattern `release-<num>`. For convenience you can use the following Git command to check out the latest release:
+
+    $ git switch --detach $(git tag --list 'release-*' --sort=version:refname | tail -1)
 
 ### How to build MacVim
 
