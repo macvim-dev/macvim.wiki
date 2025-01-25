@@ -1,11 +1,12 @@
-### Installing MacVim
+# Installing MacVim
 
-Two main options:
+## Main Options
 
-1. Using [binary release](https://github.com/macvim-dev/macvim/releases) is recommended. MacVim will automatically check for updates and prompt for installation.
+1. Using [binary release](https://github.com/macvim-dev/macvim/releases/latest) is recommended. MacVim will automatically check for updates and prompt for installation.
 2. Use [Homebrew](https://brew.sh/). Download it and do `brew install macvim` in a terminal.
 
+## Other methods
 
-### The other way
-
- - See [[Building]] for how to build MacVim yourself.
+ - _Build yourself:_ See [[Building]] for how to build MacVim yourself.
+ - _Other package managers:_ See [![Packaging status](https://repology.org/badge/tiny-repos/macvim.svg)](https://repology.org/project/macvim/versions) for other package managers that could be used to install MacVim.
+ - _Nightly builds:_ If you would like a build of the latest development version, visit [![MacVim GitHub CI](https://github.com/macvim-dev/macvim/actions/workflows/ci-macvim.yaml/badge.svg)](https://github.com/macvim-dev/macvim/actions/workflows/ci-macvim.yaml?query=branch%3Amaster+is%3Asuccess+event%3Apush), select the newest run, and download MacVim.dmg from it. _Note:_ This version of MacVim is not signed/notarized and is intended for testing only. You will have to manually go to macOS Security settings and [allow it to be run](https://support.apple.com/en-ca/guide/mac-help/mh40616/mac), or use the terminal command `xattr -d com.apple.quarantine MacVim.app`. Only do this if you are comfortable with in-development builds and want to try out the latest work-in-progress features and fixes.
