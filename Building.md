@@ -25,7 +25,7 @@ First clone the repo as above, then `configure` with the flags you want, e.g.:
     $ cd macvim/src
     $ ./configure
 
-Once this has finished, build the project:
+Once this has finished, build the project (optional: pass `-j$(sysctl -n hw.ncpu)` to build in parallel for faster builds):
 
     $ make
 
