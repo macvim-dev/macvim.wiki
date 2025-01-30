@@ -13,6 +13,8 @@
    - _Note:_ This version of MacVim is not signed/notarized and is intended for testing only. You will have to manually go to macOS Security settings and [allow it to be run](https://support.apple.com/en-ca/guide/mac-help/mh40616/mac), or use the terminal command `xattr -d com.apple.quarantine MacVim.app`. Only do this if you are comfortable with in-development builds and want to try out the latest work-in-progress features and fixes.
    - You can also do the same in the terminal by using the GitHub command-line tool [`gh`](https://github.com/cli/cli):
 
-         GH_REPO=macvim-dev/macvim gh run download \
-             $(curl "https://api.github.com/repos/macvim-dev/macvim/actions/workflows/ci-macvim.yaml/runs?per_page=1&branch=master&event=push&status=success" | jq ".workflow_runs[0].id") \
-             -n MacVim.dmg
+     ```zsh
+     gh run download \
+         -R macvim-dev/macvim -n MacVim.dmg \
+         $(gh run list -R macvim-dev/macvim -w ci-macvim.yaml -L 1 -e push -b master -s success --json databaseId -q '.[0].databaseId')
+     ```
