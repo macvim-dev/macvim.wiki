@@ -51,6 +51,8 @@ Interesting changes in Vim should be included in MacVim release notes for users 
 
 The list of new commands and functions can be obtained by diff'ing `doc/index.txt` (under `ex-cmd-index`) and `doc/usr_41.txt` (under `function-list`). New bundled plugins can be found by looking at `runtime/pack/dist/opt`.
 
+Builtin colorschemes are also a good target for calling out for users to try.
+
 # Future
 
 Long term, MacVim should try to minimize the change from Vim, to make each merge easier and less error-prone. As of this writing (2020-01-14) there are ~2000 lines of diff for all of Vim's C code (`src/*.c`). Possible ways to improve the situation:
