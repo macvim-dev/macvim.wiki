@@ -47,11 +47,9 @@ See https://github.com/orgs/community/discussions/17308
 
 # Interesting changes to include for release notes
 
-Interesting changes in Vim should be included in MacVim release notes for users who don't pay close attention to Vim development to be able to tell what changed. Generally, features and important bug fixes should be included. It's also useful to mention most newly included options, commands, functions, and bundled plugins.
+Interesting changes in Vim should be included in MacVim release notes for users who don't pay close attention to Vim development to be able to tell what changed. Generally, features and important bug fixes should be included. It's also useful to mention most newly included options, commands, functions, color schemes, and bundled plugins.
 
-The list of new commands and functions can be obtained by diff'ing `doc/index.txt` (under `ex-cmd-index`) and `doc/usr_41.txt` (under `function-list`). New bundled plugins can be found by looking at `runtime/pack/dist/opt`.
-
-Builtin colorschemes are also a good target for calling out for users to try.
+The list of new commands and functions can be obtained by diff'ing `doc/index.txt` (under `ex-cmd-index`) and `doc/usr_41.txt` (under `function-list`). New color schemes can be found in `runtime/colors`. New bundled plugins can be found by looking at `runtime/pack/dist/opt`.
 
 # Future
 
