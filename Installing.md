@@ -2,8 +2,9 @@
 
 ## Main Options
 
-1. Using [binary release](https://github.com/macvim-dev/macvim/releases/latest) is recommended. MacVim will automatically check for updates and prompt for installation.
-2. Use [Homebrew](https://brew.sh/). Download it and do `brew install macvim` in a terminal.
+1. *Recommended*: Download [official binary release](https://github.com/macvim-dev/macvim/releases/latest) directly. MacVim will automatically check for updates and prompt for installation.
+    1. You can also use [Homebrew Cask](https://formulae.brew.sh/cask/) which does the same thing of downloading the official binary release for you, by doing `brew install --cask macvim`.
+2. Use [Homebrew](https://brew.sh/). Download it and do `brew install macvim` in a terminal. If you do this, MacVim will not automatically check for updates, and the updating is handled by Homebrew instead.
 
 ## Other methods
 
