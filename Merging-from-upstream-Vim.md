@@ -23,7 +23,6 @@ Some merges will result in merge conflicts and need some cleanups. Some caveats 
   * `.github/workflows` are quite different from upstream. Usually, we don't merge from upstream and you can directly pick  MacVim's version, but it's useful to see if there are interesting changes that could be applied to MacVim as well.
   * `src/Makefile`: At the end of this file are a list of auto-generated file dependencies. This list is different between Vim and MacVim. If you see merge conflicts here, just delete all of them and run `cd src; make depend` which will recreate the dependencies correctly.
   * `src/configure.ac` / `src/auto/configure`: If these were changed, `src/auto/configure` needs to be re-generated using autoconf. The version of autoconf should match the upstream version (as of this writing it's 2.71). Easiest way to do it is to install the correct version using Homebrew (`brew install autoconf`), then do `cd src; make AUTOCONF=/opt/homebrew/Cellar/autoconf/2.71/bin/autoconf autoconf`.
-* Because Vim's repo doesn't always update runtime files, it's possible that help tags (`runtime/doc/tags`) from the upstream repo is a little outdated. It's nice to use the `helptags` command to generate help tags when merging from upstream.
 
 It's also sometimes easier to merge small amounts of Vim commits one at a time (e.g. 100-200 commits) instead of all at once if MacVim is a little behind.
 
