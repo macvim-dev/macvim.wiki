@@ -7,7 +7,7 @@ If you would like to use a package manager instead, you can use [Homebrew](https
 ### How do I save configuration settings?
 
 All settings should be saved in a file named `.gvimrc` which must be located in
-your home folder (abbreviated `~/`).  Note that you have to create this file if
+your home folder (abbreviated `~/`). Alternatively you could use `~/.config/vim/gvimrc` if you do not want to pollute your home directory. Note that you have to create this file if
 one does not already exist.  Your home folder is the one called `/Users/name`
 where `name` is your login name.  Type `:h vimrc-intro` for more information on
 Vim configuration files.
