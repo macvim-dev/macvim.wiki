@@ -1,8 +1,6 @@
 ### How to install MacVim?
 
-Download `MacVim.dmg` from [latest binary release page](https://github.com/macvim-dev/macvim/releases/latest), open the `.dmg` file, and copy `MacVim.app` to `/Applications`. See [[Installing]].
-
-If you would like to use a package manager instead, you can use [Homebrew](https://brew.sh/) to install MacVim. Simply download Homebrew and do `brew install macvim`.
+See [[Installing]].
 
 ### How do I save configuration settings?
 
