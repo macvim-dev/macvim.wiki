@@ -18,7 +18,7 @@ Reset the preferences. (It cannot be undone, so you will have to open up the pre
 
 Open MacVim from command line. The path of `MacVim.app` may vary with your installation.
 
-    $ /Applications/MacVim.app/Contents/MacOS/Vim -g -u NONE -U NONE
+    $ /Applications/MacVim.app/Contents/MacOS/Vim -g --clean
 
 See if the problem persists. If not, then the problem is in some configuration file or a plugin.
 
