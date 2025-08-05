@@ -18,6 +18,8 @@ If you want to check out a stable official release version, you can look for the
 
     $ git switch --detach $(git tag --list 'release-*' --sort=version:refname | tail -1)
 
+Pre-release releases use Git tags of the pattern `prerelease-<num>`. For example, in chronological order, you will see `release-180`, `prerelease-180.1`, `prerelease-180.2`, `release-181`. You could build these if the official release version is a little too old and you would like more updated functionality.
+
 ### How to build MacVim
 
 First clone the repo as above, then `configure` with the flags you want, e.g.:
