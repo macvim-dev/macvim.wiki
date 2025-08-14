@@ -10,7 +10,11 @@ MacVim is a fork of Vim in order to provide a GUI, and as such it routinely need
 
 # Steps
 
-To merge from upstream, add both the Vim (use the remote name `vim` to be consistent with version history) and MacVim remote to your Git repository, then run `git merge vim/master`. Resolve conflicts and commit/push.
+To merge from upstream, add both the Vim (use the remote name `vim` to be consistent with version history) and MacVim remote to your Git repository, then run `git merge vim/master`. Resolve conflicts, quickly test locally, and commit.
+
+MacVim's master branch is protected behind branch protection which requires status checks to passed. While it's possible to still directly push to master and override that, the normal procedure is to first push the new merge commit to a "staging" branch.
+
+Once CI has passed for that branch, merge the changes into master branch and push (`git switch master && git merge --ff-only staging && git push`). This makes sure that we only push passed commits to master branch and prevent breakage. In the future we can set up a CI step to automatically merge from staging once it has passed.
 
 ## Caveats
 
