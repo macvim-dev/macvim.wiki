@@ -5,7 +5,7 @@
 1. *Recommended*: Download [official binary release](https://github.com/macvim-dev/macvim/releases/latest) directly. MacVim will automatically check for updates and prompt for installation.
     1. The minimum requirement for the default binary is macOS 10.13. If you are on macOS 10.9 - 10.12, make sure to download the "legacy" version.
     1. You can also use [Homebrew Cask](https://formulae.brew.sh/cask/) which does the same thing of downloading the official binary release for you, by doing `brew install --cask macvim-app`.
-    1. You could also download newer [pre-release versions](https://github.com/macvim-dev/macvim/releases) that are not as fully tested and they do not come with full release notes or a legacy version. This allows you to get a more up-to-date version of Vim without waiting for the official full release but if you run into issues, please try the full release first.
+    1. You could also download newer [pre-release versions](https://github.com/macvim-dev/macvim/releases) (if one exists) that are not as fully tested and they do not come with full release notes or a legacy version. This allows you to get a more up-to-date version of Vim without waiting for the official full release but if you run into issues, please try the full release first.
 2. Use [Homebrew](https://brew.sh/). Download it and do `brew install macvim` in a terminal. If you do this, MacVim will not automatically check for updates, and the updating is handled by Homebrew instead.
 
 ## Other methods
