@@ -121,6 +121,14 @@ For simplicity and efficiency, you can combine step 4 and 5 instead a single con
 ps aux | grep "`pwd`.*/Vim" | grep -v grep | cut -w -f 2 | tee /dev/tty | pbcopy && osascript -e "tell application \"Xcode\" to attach active workspace document to process identifier `pbpaste` suspended false"
 ```
 
+## Localization
+
+MacVim is localized in multiple ways. Vim itself uses the `$LANG` environmental variable to determine its message translations and menu language, and MacVim on the app level uses system language to determine overall app localization (which affects some of the menu items as well). You can force MacVim to run in another language. Here is an example to run it in Traditional Chinese:
+
+```bash
+LANG=zh_TW.UTF-8 open src/MacVim/build/Release/MacVim.app --args -AppleLanguages '(zh-Hant)'
+```
+
 ## MacVim Tests
 
 MacVim has two types of tests:
