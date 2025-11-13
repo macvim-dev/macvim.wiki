@@ -14,7 +14,7 @@ To merge from upstream, add both the Vim (use the remote name `vim` to be consis
 
 MacVim's master branch is protected behind branch protection which requires status checks to have passed before you are allowed to push commits to it or merge PRs. While it's possible for a maintainer to override that by directly pushing new commits to master, the normal procedure is to first push the new merge commit to a "staging" branch first, and let CI checks run to completion.
 
-Once CI has passed for that branch, merge the changes into master branch and push. There should be no GitHub warnings about overriding branch protection rules if staging has passed CI. This makes sure that we only push tested commits to master branch and prevent breakage. While it's possible to set up a CI step to automatically merge from staging once it has passed to save a manual step, generally we prefer to have read-only CI for security reasons, and so we do this step manually for now.
+Once CI has passed for that branch, push the same commit to master branch. There should be no GitHub warnings about overriding branch protection rules if staging has passed CI with said commit. This makes sure that we only push tested commits to master branch and prevents breakage. While it's possible to set up a CI step to automatically merge from staging once CI has passed, generally we prefer to have read-only CI for security reasons, and so we do this step manually for now.
 
 ## Caveats
 
