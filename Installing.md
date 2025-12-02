@@ -30,7 +30,7 @@ If you installed MacVim using the recommended official binary release, you can s
 * *Preferences:* (warning: deleting these will remove all MacVim settings)
     * `Preferences/org.vim.MacVim.plist`
     * `Preferences/org.vim.MacVim.LSSharedFileList.plist`
-* *Only for MacVim installed before r183:*
+* *Only necessary for MacVim installed before r183:*
     * `WebKit/org.vim.MacVim/`
     * `HTTPStorages/org.vim.MacVim/`
 
