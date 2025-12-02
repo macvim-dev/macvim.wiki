@@ -21,3 +21,17 @@
          $(gh run list -R macvim-dev/macvim -w ci-macvim.yaml -L 1 -e push -b master -s success --json databaseId -q '.[0].databaseId')
      ```
    - _Note:_ This version of MacVim is not signed/notarized and is intended for testing only. You will have to manually go to macOS Security settings and [allow it to be run](https://support.apple.com/en-ca/guide/mac-help/mh40616/mac), or use the terminal command `xattr -d com.apple.quarantine MacVim.app`. Only do this if you are comfortable with in-development builds and want to try out the latest work-in-progress features and fixes.
+
+# Uninstalling MacVim
+
+If you installed MacVim using the recommended official binary release, you can simply remove `/Applications/MacVim.app`. Additionally, you can optionally remove the following files and folders in `~/Library` to remove all traces of the program:
+
+* `Caches/org.vim.MacVim/`
+* *Preferences:* (warning: deleting these will remove all MacVim settings)
+    * `Preferences/org.vim.MacVim.plist`
+    * `Preferences/org.vim.MacVim.LSSharedFileList.plist`
+* *Only for MacVim installed before r183:*
+    * `WebKit/org.vim.MacVim/`
+    * `HTTPStorages/org.vim.MacVim/`
+
+Otherwise, follow the instructions of the package manager (e.g. Homebrew) that you used.
