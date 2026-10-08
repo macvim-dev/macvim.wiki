@@ -28,6 +28,7 @@ Some merges will result in merge conflicts and need some cleanups. Some caveats 
   * `.github/workflows` are quite different from upstream. Usually, we don't merge from upstream and you can directly pick  MacVim's version, but it's useful to see if there are interesting changes that could be applied to MacVim as well.
     * In particular, `ci.yml` is removed from MacVim, so you should simply do `git rm .github/workflows/ci.yml` to re-delete it.
     * The per-platform ones (e.g. `ci-macos.yml`) are kept for reference, but it's useful to look at their changes in case there are interesting changes to incorporate into `ci-macvim.yml`.
+  * `.github/pull_request_template.md` is removed in MacVim.
   * `src/Makefile`: At the end of this file are a list of auto-generated file dependencies. This list is different between Vim and MacVim. If you see merge conflicts here, just delete all of them and run `cd src; make depend` which will recreate the dependencies correctly.
 
 It's also sometimes easier to merge small amounts of Vim commits one at a time (e.g. 100-200 commits) instead of all at once if MacVim is a little behind.
