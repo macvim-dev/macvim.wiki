@@ -26,8 +26,7 @@ Some merges will result in merge conflicts and need some cleanups. Some caveats 
   * `src/configure.ac` / `src/auto/configure`: If these were changed, `src/auto/configure` needs to be re-generated using autoconf. The version of autoconf should match the upstream version. Easiest way to do it is to install the correct version using Homebrew (`brew install autoconf`), then do `cd src; make AUTOCONF=/opt/homebrew/Cellar/autoconf/2.71/bin/autoconf autoconf`.
   * `src/ex_cmdidxs.h`: This file is auto-generated from all the registered Vim Ex commands. Since MacVim has unique commands (e.g. `:macmenu`) this file is likely to generate a conflict every time Vim adds a command. Use `cd src; make cmdidxs` to regenerate this file.
   * `.github/workflows` are quite different from upstream. Usually, we don't merge from upstream and you can directly pick  MacVim's version, but it's useful to see if there are interesting changes that could be applied to MacVim as well.
-    * In particular, `ci.yml` is removed from MacVim, so you should simply do `git rm .github/workflows/ci.yml` to re-delete it.
-    * The per-platform ones (e.g. `ci-macos.yml`) are kept for reference, but it's useful to look at their changes in case there are interesting changes to incorporate into `ci-macvim.yml`.
+    * Vim's own CI YAML files are mostly moved to a separate vim_unused folder. During normal Git merge, rename detection should successfully resolve any changes to the upstream files. It could be interesting to see changes to the upstream `ci-macos.yml` file and incorporate changes to our own `ci-macvim.yml` if they look useful.
   * `.github/pull_request_template.md` is removed in MacVim.
   * `src/Makefile`: At the end of this file are a list of auto-generated file dependencies. This list is different between Vim and MacVim. If you see merge conflicts here, just delete all of them and run `cd src; make depend` which will recreate the dependencies correctly.
 
